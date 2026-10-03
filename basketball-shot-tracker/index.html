@@ -1,0 +1,4946 @@
+﻿<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=unicode">
+<meta name=ProgId content=Word.Document>
+<meta name=Generator content="Microsoft Word 15">
+<meta name=Originator content="Microsoft Word 15">
+<link rel=File-List href="index_files/filelist.xml">
+<link rel=Edit-Time-Data href="index_files/editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<title>Computer Vision Course Project | ECE, Virginia Tech | Fall 2021: ECE
+4554/5554</title>
+<!--[if gte mso 9]><xml>
+ <o:DocumentProperties>
+  <o:Author>Lynn Abbott</o:Author>
+  <o:LastAuthor>Lynn Abbott</o:LastAuthor>
+  <o:Revision>2</o:Revision>
+  <o:TotalTime>1</o:TotalTime>
+  <o:Created>2026-09-21T17:56:00Z</o:Created>
+  <o:LastSaved>2026-09-21T17:57:00Z</o:LastSaved>
+  <o:Pages>4</o:Pages>
+  <o:Words>464</o:Words>
+  <o:Characters>2651</o:Characters>
+  <o:Lines>22</o:Lines>
+  <o:Paragraphs>6</o:Paragraphs>
+  <o:CharactersWithSpaces>3109</o:CharactersWithSpaces>
+  <o:Version>16.00</o:Version>
+ </o:DocumentProperties>
+ <o:OfficeDocumentSettings>
+  <o:AllowPNG/>
+ </o:OfficeDocumentSettings>
+</xml><![endif]-->
+<link rel=themeData href="index_files/themedata.thmx">
+<link rel=colorSchemeMapping href="index_files/colorschememapping.xml">
+<!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:View>Print</w:View>
+  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackFormatting/>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:DoNotPromoteQF/>
+  <w:LidThemeOther>EN-US</w:LidThemeOther>
+  <w:LidThemeAsian>X-NONE</w:LidThemeAsian>
+  <w:LidThemeComplexScript>X-NONE</w:LidThemeComplexScript>
+  <w:Compatibility>
+   <w:BreakWrappedTables/>
+   <w:SplitPgBreakAndParaMark/>
+  </w:Compatibility>
+  <m:mathPr>
+   <m:mathFont m:val="Cambria Math"/>
+   <m:brkBin m:val="before"/>
+   <m:brkBinSub m:val="&#45;-"/>
+   <m:smallFrac m:val="off"/>
+   <m:dispDef/>
+   <m:lMargin m:val="0"/>
+   <m:rMargin m:val="0"/>
+   <m:defJc m:val="centerGroup"/>
+   <m:wrapIndent m:val="1440"/>
+   <m:intLim m:val="subSup"/>
+   <m:naryLim m:val="undOvr"/>
+  </m:mathPr></w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
+  DefSemiHidden="false" DefQFormat="false" DefPriority="99"
+  LatentStyleCount="376">
+  <w:LsdException Locked="false" Priority="0" QFormat="true" Name="Normal"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 1"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 2"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 3"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 4"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 5"/>
+  <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 6"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 7"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 8"/>
+  <w:LsdException Locked="false" Priority="9" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="heading 9"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index 9"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 1"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 2"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 3"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 4"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 5"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 6"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 7"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 8"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" Name="toc 9"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footnote text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="header"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footer"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="index heading"/>
+  <w:LsdException Locked="false" Priority="35" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="caption"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="table of figures"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="envelope address"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="envelope return"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="footnote reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="line number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="page number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="endnote reference"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="endnote text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="table of authorities"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="macro"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="toa heading"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Bullet 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Number 5"/>
+  <w:LsdException Locked="false" Priority="10" QFormat="true" Name="Title"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Closing"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Signature"/>
+  <w:LsdException Locked="false" Priority="1" SemiHidden="true"
+   UnhideWhenUsed="true" Name="Default Paragraph Font"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="List Continue 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Message Header"/>
+  <w:LsdException Locked="false" Priority="11" QFormat="true" Name="Subtitle"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Salutation"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Date"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text First Indent"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text First Indent 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Note Heading"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Body Text Indent 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Block Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Hyperlink"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="FollowedHyperlink"/>
+  <w:LsdException Locked="false" Priority="22" QFormat="true" Name="Strong"/>
+  <w:LsdException Locked="false" Priority="20" QFormat="true" Name="Emphasis"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Document Map"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Plain Text"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="E-mail Signature"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Top of Form"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Bottom of Form"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal (Web)"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Acronym"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Address"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Cite"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Code"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Definition"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Keyboard"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Preformatted"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Sample"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Typewriter"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="HTML Variable"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Normal Table"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="annotation subject"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="No List"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Outline List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Simple 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Classic 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Colorful 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Columns 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Grid 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 4"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 5"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 7"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table List 8"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table 3D effects 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Contemporary"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Elegant"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Professional"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Subtle 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Subtle 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 2"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Web 3"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Balloon Text"/>
+  <w:LsdException Locked="false" Priority="39" Name="Table Grid"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Table Theme"/>
+  <w:LsdException Locked="false" SemiHidden="true" Name="Placeholder Text"/>
+  <w:LsdException Locked="false" Priority="1" QFormat="true" Name="No Spacing"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 1"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 1"/>
+  <w:LsdException Locked="false" SemiHidden="true" Name="Revision"/>
+  <w:LsdException Locked="false" Priority="34" QFormat="true"
+   Name="List Paragraph"/>
+  <w:LsdException Locked="false" Priority="29" QFormat="true" Name="Quote"/>
+  <w:LsdException Locked="false" Priority="30" QFormat="true"
+   Name="Intense Quote"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 1"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 1"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 1"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 1"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 1"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 2"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 2"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 2"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 2"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 2"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 2"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 3"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 3"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 3"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 3"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 3"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 3"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 4"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 4"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 4"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 4"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 4"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 4"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 5"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 5"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 5"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 5"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 5"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 5"/>
+  <w:LsdException Locked="false" Priority="60" Name="Light Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="61" Name="Light List Accent 6"/>
+  <w:LsdException Locked="false" Priority="62" Name="Light Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="63" Name="Medium Shading 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="64" Name="Medium Shading 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="65" Name="Medium List 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="66" Name="Medium List 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="67" Name="Medium Grid 1 Accent 6"/>
+  <w:LsdException Locked="false" Priority="68" Name="Medium Grid 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="69" Name="Medium Grid 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="70" Name="Dark List Accent 6"/>
+  <w:LsdException Locked="false" Priority="71" Name="Colorful Shading Accent 6"/>
+  <w:LsdException Locked="false" Priority="72" Name="Colorful List Accent 6"/>
+  <w:LsdException Locked="false" Priority="73" Name="Colorful Grid Accent 6"/>
+  <w:LsdException Locked="false" Priority="19" QFormat="true"
+   Name="Subtle Emphasis"/>
+  <w:LsdException Locked="false" Priority="21" QFormat="true"
+   Name="Intense Emphasis"/>
+  <w:LsdException Locked="false" Priority="31" QFormat="true"
+   Name="Subtle Reference"/>
+  <w:LsdException Locked="false" Priority="32" QFormat="true"
+   Name="Intense Reference"/>
+  <w:LsdException Locked="false" Priority="33" QFormat="true" Name="Book Title"/>
+  <w:LsdException Locked="false" Priority="37" SemiHidden="true"
+   UnhideWhenUsed="true" Name="Bibliography"/>
+  <w:LsdException Locked="false" Priority="39" SemiHidden="true"
+   UnhideWhenUsed="true" QFormat="true" Name="TOC Heading"/>
+  <w:LsdException Locked="false" Priority="41" Name="Plain Table 1"/>
+  <w:LsdException Locked="false" Priority="42" Name="Plain Table 2"/>
+  <w:LsdException Locked="false" Priority="43" Name="Plain Table 3"/>
+  <w:LsdException Locked="false" Priority="44" Name="Plain Table 4"/>
+  <w:LsdException Locked="false" Priority="45" Name="Plain Table 5"/>
+  <w:LsdException Locked="false" Priority="40" Name="Grid Table Light"/>
+  <w:LsdException Locked="false" Priority="46" Name="Grid Table 1 Light"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark"/>
+  <w:LsdException Locked="false" Priority="51" Name="Grid Table 6 Colorful"/>
+  <w:LsdException Locked="false" Priority="52" Name="Grid Table 7 Colorful"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 1"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 1"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 1"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 2"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 2"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 2"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 3"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 3"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 3"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 4"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 4"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 5"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 5"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 5"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="Grid Table 1 Light Accent 6"/>
+  <w:LsdException Locked="false" Priority="47" Name="Grid Table 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="48" Name="Grid Table 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="49" Name="Grid Table 4 Accent 6"/>
+  <w:LsdException Locked="false" Priority="50" Name="Grid Table 5 Dark Accent 6"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="Grid Table 6 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="Grid Table 7 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="46" Name="List Table 1 Light"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark"/>
+  <w:LsdException Locked="false" Priority="51" Name="List Table 6 Colorful"/>
+  <w:LsdException Locked="false" Priority="52" Name="List Table 7 Colorful"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 1"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 1"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 1"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 1"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 1"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 1"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 2"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 2"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 2"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 2"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 2"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 2"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 3"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 3"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 3"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 3"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 3"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 3"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 4"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 4"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 4"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 4"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 4"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 4"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 5"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 5"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 5"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 5"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 5"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 5"/>
+  <w:LsdException Locked="false" Priority="46"
+   Name="List Table 1 Light Accent 6"/>
+  <w:LsdException Locked="false" Priority="47" Name="List Table 2 Accent 6"/>
+  <w:LsdException Locked="false" Priority="48" Name="List Table 3 Accent 6"/>
+  <w:LsdException Locked="false" Priority="49" Name="List Table 4 Accent 6"/>
+  <w:LsdException Locked="false" Priority="50" Name="List Table 5 Dark Accent 6"/>
+  <w:LsdException Locked="false" Priority="51"
+   Name="List Table 6 Colorful Accent 6"/>
+  <w:LsdException Locked="false" Priority="52"
+   Name="List Table 7 Colorful Accent 6"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Mention"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Smart Hyperlink"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Hashtag"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Unresolved Mention"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Smart Link"/>
+ </w:LatentStyles>
+</xml><![endif]-->
+<link rel=Stylesheet type="text/css" media=all href="css/bootstrap.css">
+<link rel=Stylesheet type="text/css" media=all
+href="css/bootstrap-responsive.min.css">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Helvetica;
+	panose-1:2 11 6 4 2 2 2 2 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:-536858881 -1073711013 9 0 511 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:roman;
+	mso-font-pitch:variable;
+	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
+@font-face
+	{font-family:inherit;
+	panose-1:0 0 0 0 0 0 0 0 0 0;
+	mso-font-alt:Cambria;
+	mso-font-charset:0;
+	mso-generic-font-family:roman;
+	mso-font-format:other;
+	mso-font-pitch:auto;
+	mso-font-signature:0 0 0 0 0 0;}
+@font-face
+	{font-family:Consolas;
+	panose-1:2 11 6 9 2 2 4 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:modern;
+	mso-font-pitch:fixed;
+	mso-font-signature:-536869121 64767 1 0 415 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+h1
+	{mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 1 Char";
+	margin-top:7.5pt;
+	line-height:30.0pt;
+	mso-pagination:widow-orphan;
+	mso-outline-level:1;
+	font-size:29.0pt;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-weight:bold;}
+h2
+	{mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 2 Char";
+	margin-top:7.5pt;
+	line-height:30.0pt;
+	mso-pagination:widow-orphan;
+	mso-outline-level:2;
+	font-size:23.5pt;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-weight:bold;}
+h3
+	{mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 3 Char";
+	margin-top:7.5pt;
+	mso-line-height-alt:14.4pt;
+	mso-pagination:widow-orphan;
+	mso-outline-level:3;
+	font-size:18.5pt;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-weight:bold;}
+h4
+	{mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 4 Char";
+	margin-top:7.5pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	mso-outline-level:4;
+	font-size:13.0pt;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-weight:bold;}
+h5
+	{mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 5 Char";
+	margin-top:7.5pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	mso-outline-level:5;
+	font-size:10.5pt;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-weight:bold;}
+h6
+	{mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 6 Char";
+	margin-top:7.5pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	mso-outline-level:6;
+	font-size:9.0pt;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-weight:bold;}
+a:link, span.MsoHyperlink
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	color:#003399;
+	mso-text-animation:none;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;}
+a:visited, span.MsoHyperlinkFollowed
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	color:#003399;
+	mso-text-animation:none;
+	text-decoration:none;
+	text-underline:none;
+	text-decoration:none;
+	text-line-through:none;}
+p
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+address
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-link:"HTML Address Char";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:15.0pt;
+	margin-left:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+code
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-ansi-font-size:9.0pt;
+	mso-bidi-font-size:9.0pt;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	mso-bidi-font-family:"Courier New";}
+pre
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-link:"HTML Preformatted Char";
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt;
+	background:whitesmoke;
+	word-break:break-all;
+	border:none;
+	mso-border-alt:solid #CCCCCC .75pt;
+	padding:0in;
+	mso-padding-alt:7.0pt 7.0pt 7.0pt 7.0pt;
+	font-size:10.0pt;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	mso-bidi-font-family:"Courier New";}
+span.HTMLAddressChar
+	{mso-style-name:"HTML Address Char";
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"HTML Address";
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-style:italic;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 1";
+	mso-ansi-font-size:20.0pt;
+	mso-bidi-font-size:20.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 2";
+	mso-ansi-font-size:16.0pt;
+	mso-bidi-font-size:16.0pt;
+	font-family:"Aptos Display",sans-serif;
+	mso-ascii-font-family:"Aptos Display";
+	mso-ascii-theme-font:major-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Aptos Display";
+	mso-hansi-theme-font:major-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Heading3Char
+	{mso-style-name:"Heading 3 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 3";
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Heading4Char
+	{mso-style-name:"Heading 4 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 4";
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;
+	font-style:italic;}
+span.Heading5Char
+	{mso-style-name:"Heading 5 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 5";
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-themecolor:accent1;
+	mso-themeshade:191;}
+span.Heading6Char
+	{mso-style-name:"Heading 6 Char";
+	mso-style-noshow:yes;
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 6";
+	mso-ansi-font-size:12.0pt;
+	mso-bidi-font-size:12.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#595959;
+	mso-themecolor:text1;
+	mso-themetint:166;
+	font-style:italic;}
+span.HTMLPreformattedChar
+	{mso-style-name:"HTML Preformatted Char";
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"HTML Preformatted";
+	font-family:Consolas;
+	mso-ascii-font-family:Consolas;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	mso-hansi-font-family:Consolas;}
+p.msonormal0, li.msonormal0, div.msonormal0
+	{mso-style-name:msonormal;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.hide-text, li.hide-text, div.hide-text
+	{mso-style-name:hide-text;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-block-level, li.input-block-level, div.input-block-level
+	{mso-style-name:input-block-level;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.img-polaroid, li.img-polaroid, div.img-polaroid
+	{mso-style-name:img-polaroid;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:white;
+	border:none;
+	mso-border-alt:solid #CCCCCC .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 3.0pt 3.0pt 3.0pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.row, li.row, div.row
+	{mso-style-name:row;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:-15.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.container, li.container, div.container
+	{mso-style-name:container;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span12, li.span12, div.span12
+	{mso-style-name:span12;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span11, li.span11, div.span11
+	{mso-style-name:span11;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span10, li.span10, div.span10
+	{mso-style-name:span10;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span9, li.span9, div.span9
+	{mso-style-name:span9;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span8, li.span8, div.span8
+	{mso-style-name:span8;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span7, li.span7, div.span7
+	{mso-style-name:span7;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span6, li.span6, div.span6
+	{mso-style-name:span6;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span5, li.span5, div.span5
+	{mso-style-name:span5;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span4, li.span4, div.span4
+	{mso-style-name:span4;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span3, li.span3, div.span3
+	{mso-style-name:span3;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span2, li.span2, div.span2
+	{mso-style-name:span2;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span1, li.span1, div.span1
+	{mso-style-name:span1;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset12, li.offset12, div.offset12
+	{mso-style-name:offset12;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:735.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset11, li.offset11, div.offset11
+	{mso-style-name:offset11;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:675.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset10, li.offset10, div.offset10
+	{mso-style-name:offset10;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:615.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset9, li.offset9, div.offset9
+	{mso-style-name:offset9;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:555.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset8, li.offset8, div.offset8
+	{mso-style-name:offset8;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:495.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset7, li.offset7, div.offset7
+	{mso-style-name:offset7;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:435.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset6, li.offset6, div.offset6
+	{mso-style-name:offset6;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:375.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset5, li.offset5, div.offset5
+	{mso-style-name:offset5;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:315.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset4, li.offset4, div.offset4
+	{mso-style-name:offset4;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:255.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset3, li.offset3, div.offset3
+	{mso-style-name:offset3;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:195.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset2, li.offset2, div.offset2
+	{mso-style-name:offset2;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:135.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset1, li.offset1, div.offset1
+	{mso-style-name:offset1;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:75.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.row-fluid, li.row-fluid, div.row-fluid
+	{mso-style-name:row-fluid;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.container-fluid, li.container-fluid, div.container-fluid
+	{mso-style-name:container-fluid;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.lead, li.lead, div.lead
+	{mso-style-name:lead;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:15.0pt;
+	line-height:22.5pt;
+	mso-pagination:widow-orphan;
+	font-size:16.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.muted, li.muted, div.muted
+	{mso-style-name:muted;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.text-warning, li.text-warning, div.text-warning
+	{mso-style-name:text-warning;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.text-error, li.text-error, div.text-error
+	{mso-style-name:text-error;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.text-info, li.text-info, div.text-info
+	{mso-style-name:text-info;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.text-success, li.text-success, div.text-success
+	{mso-style-name:text-success;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.page-header, li.page-header, div.page-header
+	{mso-style-name:page-header;
+	mso-style-unhide:no;
+	margin-top:15.0pt;
+	margin-right:0in;
+	margin-bottom:22.5pt;
+	margin-left:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-bottom-alt:solid #EEEEEE .75pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 7.0pt 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.uneditable-input, li.uneditable-input, div.uneditable-input
+	{mso-style-name:uneditable-input;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#FCFCFC;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.uneditable-textarea, li.uneditable-textarea, div.uneditable-textarea
+	{mso-style-name:uneditable-textarea;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#FCFCFC;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.radio, li.radio, div.radio
+	{mso-style-name:radio;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.checkbox, li.checkbox, div.checkbox
+	{mso-style-name:checkbox;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-mini, li.input-mini, div.input-mini
+	{mso-style-name:input-mini;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-small, li.input-small, div.input-small
+	{mso-style-name:input-small;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-medium, li.input-medium, div.input-medium
+	{mso-style-name:input-medium;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-large, li.input-large, div.input-large
+	{mso-style-name:input-large;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-xlarge, li.input-xlarge, div.input-xlarge
+	{mso-style-name:input-xlarge;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-xxlarge, li.input-xxlarge, div.input-xxlarge
+	{mso-style-name:input-xxlarge;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.form-actions, li.form-actions, div.form-actions
+	{mso-style-name:form-actions;
+	mso-style-unhide:no;
+	margin-top:15.0pt;
+	margin-right:0in;
+	margin-bottom:15.0pt;
+	margin-left:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-top-alt:solid #E5E5E5 .75pt;
+	padding:0in;
+	mso-padding-alt:14.0pt 0in 0in 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.help-block, li.help-block, div.help-block
+	{mso-style-name:help-block;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.help-inline, li.help-inline, div.help-inline
+	{mso-style-name:help-inline;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-append, li.input-append, div.input-append
+	{mso-style-name:input-append;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:3.75pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-prepend, li.input-prepend, div.input-prepend
+	{mso-style-name:input-prepend;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:3.75pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.control-group, li.control-group, div.control-group
+	{mso-style-name:control-group;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.table, li.table, div.table
+	{mso-style-name:table;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:15.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.table-bordered, li.table-bordered, div.table-bordered
+	{mso-style-name:table-bordered;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-alt:solid #DDDDDD .75pt;
+	mso-border-left-alt:solid #DDDDDD .25pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.icon-random, li.icon-random, div.icon-random
+	{mso-style-name:icon-random;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.icon-folder-open, li.icon-folder-open, div.icon-folder-open
+	{mso-style-name:icon-folder-open;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret, li.caret, div.caret
+	{mso-style-name:caret;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid black 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.dropdown-menu, li.dropdown-menu, div.dropdown-menu
+	{mso-style-name:dropdown-menu;
+	mso-style-unhide:no;
+	margin-top:1.5pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:white;
+	border:none;
+	mso-border-alt:solid #CCCCCC .75pt;
+	padding:0in;
+	mso-padding-alt:4.0pt 0in 4.0pt 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.typeahead, li.typeahead, div.typeahead
+	{mso-style-name:typeahead;
+	mso-style-unhide:no;
+	margin-top:1.5pt;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.well, li.well, div.well
+	{mso-style-name:well;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:15.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-alt:solid #E3E3E3 .75pt;
+	padding:0in;
+	mso-padding-alt:14.0pt 14.0pt 14.0pt 14.0pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.well-large, li.well-large, div.well-large
+	{mso-style-name:well-large;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.well-small, li.well-small, div.well-small
+	{mso-style-name:well-small;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.collapse, li.collapse, div.collapse
+	{mso-style-name:collapse;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.close, li.close, div.close
+	{mso-style-name:close;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:15.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-weight:bold;}
+p.btn, li.btn, div.btn
+	{mso-style-name:btn;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:0in;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-alt:solid #C5C5C5 .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 9.0pt 3.0pt 9.0pt;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-large, li.btn-large, div.btn-large
+	{mso-style-name:btn-large;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:13.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-small, li.btn-small, div.btn-small
+	{mso-style-name:btn-small;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-mini, li.btn-mini, div.btn-mini
+	{mso-style-name:btn-mini;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:8.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-block, li.btn-block, div.btn-block
+	{mso-style-name:btn-block;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-primary, li.btn-primary, div.btn-primary
+	{mso-style-name:btn-primary;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#006DCC;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-warning, li.btn-warning, div.btn-warning
+	{mso-style-name:btn-warning;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#FAA732;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-danger, li.btn-danger, div.btn-danger
+	{mso-style-name:btn-danger;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#DA4F49;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-success, li.btn-success, div.btn-success
+	{mso-style-name:btn-success;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#5BB75B;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-info, li.btn-info, div.btn-info
+	{mso-style-name:btn-info;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#49AFCD;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-inverse, li.btn-inverse, div.btn-inverse
+	{mso-style-name:btn-inverse;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#363636;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-link, li.btn-link, div.btn-link
+	{mso-style-name:btn-link;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-group, li.btn-group, div.btn-group
+	{mso-style-name:btn-group;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-toolbar, li.btn-toolbar, div.btn-toolbar
+	{mso-style-name:btn-toolbar;
+	mso-style-unhide:no;
+	margin-top:7.5pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.alert, li.alert, div.alert
+	{mso-style-name:alert;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:15.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#FCF8E3;
+	border:none;
+	mso-border-alt:solid #FBEED5 .75pt;
+	padding:0in;
+	mso-padding-alt:6.0pt 26.0pt 6.0pt 11.0pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.alert-success, li.alert-success, div.alert-success
+	{mso-style-name:alert-success;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#DFF0D8;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.alert-danger, li.alert-danger, div.alert-danger
+	{mso-style-name:alert-danger;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#F2DEDE;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.alert-error, li.alert-error, div.alert-error
+	{mso-style-name:alert-error;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#F2DEDE;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.alert-info, li.alert-info, div.alert-info
+	{mso-style-name:alert-info;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#D9EDF7;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.alert-block, li.alert-block, div.alert-block
+	{mso-style-name:alert-block;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.nav, li.nav, div.nav
+	{mso-style-name:nav;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:15.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.nav-header, li.nav-header, div.nav-header
+	{mso-style-name:nav-header;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:8.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-weight:bold;}
+p.nav-list, li.nav-list, div.nav-list
+	{mso-style-name:nav-list;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.nav-tabs, li.nav-tabs, div.nav-tabs
+	{mso-style-name:nav-tabs;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-bottom-alt:solid #DDDDDD .75pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar, li.navbar, div.navbar
+	{mso-style-name:navbar;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:15.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-inner, li.navbar-inner, div.navbar-inner
+	{mso-style-name:navbar-inner;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#FAFAFA;
+	border:none;
+	mso-border-alt:solid #D4D4D4 .75pt;
+	padding:0in;
+	mso-padding-alt:0in 15.0pt 0in 15.0pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-text, li.navbar-text, div.navbar-text
+	{mso-style-name:navbar-text;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:0in;
+	line-height:30.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-link, li.navbar-link, div.navbar-link
+	{mso-style-name:navbar-link;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-form, li.navbar-form, div.navbar-form
+	{mso-style-name:navbar-form;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-search, li.navbar-search, div.navbar-search
+	{mso-style-name:navbar-search;
+	mso-style-unhide:no;
+	margin-top:3.75pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-static-top, li.navbar-static-top, div.navbar-static-top
+	{mso-style-name:navbar-static-top;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-fixed-top, li.navbar-fixed-top, div.navbar-fixed-top
+	{mso-style-name:navbar-fixed-top;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-fixed-bottom, li.navbar-fixed-bottom, div.navbar-fixed-bottom
+	{mso-style-name:navbar-fixed-bottom;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.breadcrumb, li.breadcrumb, div.breadcrumb
+	{mso-style-name:breadcrumb;
+	mso-style-unhide:no;
+	margin-bottom:15.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.pagination, li.pagination, div.pagination
+	{mso-style-name:pagination;
+	mso-style-unhide:no;
+	margin-top:15.0pt;
+	margin-right:0in;
+	margin-bottom:15.0pt;
+	margin-left:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.pagination-centered, li.pagination-centered, div.pagination-centered
+	{mso-style-name:pagination-centered;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.pagination-right, li.pagination-right, div.pagination-right
+	{mso-style-name:pagination-right;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	text-align:right;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.pager, li.pager, div.pager
+	{mso-style-name:pager;
+	mso-style-unhide:no;
+	margin-top:15.0pt;
+	margin-right:0in;
+	margin-bottom:15.0pt;
+	margin-left:0in;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.modal-backdrop, li.modal-backdrop, div.modal-backdrop
+	{mso-style-name:modal-backdrop;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:black;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.modal, li.modal, div.modal
+	{mso-style-name:modal;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:-210.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:white;
+	border:none;
+	mso-border-alt:solid #999999 .75pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.modal-header, li.modal-header, div.modal-header
+	{mso-style-name:modal-header;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-bottom-alt:solid #EEEEEE .75pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 7.0pt 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.modal-body, li.modal-body, div.modal-body
+	{mso-style-name:modal-body;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.modal-form, li.modal-form, div.modal-form
+	{mso-style-name:modal-form;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:0in;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.modal-footer, li.modal-footer, div.modal-footer
+	{mso-style-name:modal-footer;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:0in;
+	text-align:right;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-top-alt:solid #DDDDDD .75pt;
+	padding:0in;
+	mso-padding-alt:11.0pt 0in 0in 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.tooltip, li.tooltip, div.tooltip
+	{mso-style-name:tooltip;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:8.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.tooltip-inner, li.tooltip-inner, div.tooltip-inner
+	{mso-style-name:tooltip-inner;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:black;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.tooltip-arrow, li.tooltip-arrow, div.tooltip-arrow
+	{mso-style-name:tooltip-arrow;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-alt:solid windowtext 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.popover, li.popover, div.popover
+	{mso-style-name:popover;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:white;
+	border:none;
+	mso-border-alt:solid #CCCCCC .75pt;
+	padding:0in;
+	mso-padding-alt:1.0pt 1.0pt 1.0pt 1.0pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.popover-title, li.popover-title, div.popover-title
+	{mso-style-name:popover-title;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	line-height:13.5pt;
+	mso-pagination:widow-orphan;
+	background:#F7F7F7;
+	border:none;
+	mso-border-bottom-alt:solid #EBEBEB .75pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 6.0pt 0in;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.popover-content, li.popover-content, div.popover-content
+	{mso-style-name:popover-content;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.thumbnails, li.thumbnails, div.thumbnails
+	{mso-style-name:thumbnails;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	margin-left:-15.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.thumbnail, li.thumbnail, div.thumbnail
+	{mso-style-name:thumbnail;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-alt:solid #DDDDDD .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 3.0pt 3.0pt 3.0pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.media, li.media, div.media
+	{mso-style-name:media;
+	mso-style-unhide:no;
+	margin-top:11.25pt;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.media-object, li.media-object, div.media-object
+	{mso-style-name:media-object;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.media-heading, li.media-heading, div.media-heading
+	{mso-style-name:media-heading;
+	mso-style-unhide:no;
+	margin-bottom:3.75pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.media-list, li.media-list, div.media-list
+	{mso-style-name:media-list;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.label, li.label, div.label
+	{mso-style-name:label;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:10.5pt;
+	mso-pagination:widow-orphan;
+	background:#999999;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-weight:bold;}
+p.badge, li.badge, div.badge
+	{mso-style-name:badge;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:10.5pt;
+	mso-pagination:widow-orphan;
+	background:#999999;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	font-weight:bold;}
+p.label-important, li.label-important, div.label-important
+	{mso-style-name:label-important;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#B94A48;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.badge-important, li.badge-important, div.badge-important
+	{mso-style-name:badge-important;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#B94A48;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.label-importanthref, li.label-importanthref, div.label-importanthref
+	{mso-style-name:"label-important\[href\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#953B39;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.badge-importanthref, li.badge-importanthref, div.badge-importanthref
+	{mso-style-name:"badge-important\[href\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#953B39;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.label-warning, li.label-warning, div.label-warning
+	{mso-style-name:label-warning;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#F89406;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.badge-warning, li.badge-warning, div.badge-warning
+	{mso-style-name:badge-warning;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#F89406;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.label-warninghref, li.label-warninghref, div.label-warninghref
+	{mso-style-name:"label-warning\[href\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#C67605;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.badge-warninghref, li.badge-warninghref, div.badge-warninghref
+	{mso-style-name:"badge-warning\[href\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#C67605;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.label-success, li.label-success, div.label-success
+	{mso-style-name:label-success;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#468847;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.badge-success, li.badge-success, div.badge-success
+	{mso-style-name:badge-success;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#468847;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.label-successhref, li.label-successhref, div.label-successhref
+	{mso-style-name:"label-success\[href\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#356635;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.badge-successhref, li.badge-successhref, div.badge-successhref
+	{mso-style-name:"badge-success\[href\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#356635;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.label-info, li.label-info, div.label-info
+	{mso-style-name:label-info;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#3A87AD;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.badge-info, li.badge-info, div.badge-info
+	{mso-style-name:badge-info;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#3A87AD;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.label-infohref, li.label-infohref, div.label-infohref
+	{mso-style-name:"label-info\[href\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#2D6987;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.badge-infohref, li.badge-infohref, div.badge-infohref
+	{mso-style-name:"badge-info\[href\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#2D6987;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.label-inverse, li.label-inverse, div.label-inverse
+	{mso-style-name:label-inverse;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#333333;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.badge-inverse, li.badge-inverse, div.badge-inverse
+	{mso-style-name:badge-inverse;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#333333;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.label-inversehref, li.label-inversehref, div.label-inversehref
+	{mso-style-name:"label-inverse\[href\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#1A1A1A;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.badge-inversehref, li.badge-inversehref, div.badge-inversehref
+	{mso-style-name:"badge-inverse\[href\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#1A1A1A;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.progress, li.progress, div.progress
+	{mso-style-name:progress;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:15.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#F7F7F7;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.accordion, li.accordion, div.accordion
+	{mso-style-name:accordion;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:15.0pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.accordion-group, li.accordion-group, div.accordion-group
+	{mso-style-name:accordion-group;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:1.5pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-alt:solid #E5E5E5 .75pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.accordion-heading, li.accordion-heading, div.accordion-heading
+	{mso-style-name:accordion-heading;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.accordion-inner, li.accordion-inner, div.accordion-inner
+	{mso-style-name:accordion-inner;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid #E5E5E5 .75pt;
+	padding:0in;
+	mso-padding-alt:7.0pt 0in 0in 0in;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.carousel, li.carousel, div.carousel
+	{mso-style-name:carousel;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.carousel-inner, li.carousel-inner, div.carousel-inner
+	{mso-style-name:carousel-inner;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.carousel-control, li.carousel-control, div.carousel-control
+	{mso-style-name:carousel-control;
+	mso-style-unhide:no;
+	mso-margin-bottom-alt:auto;
+	text-align:center;
+	mso-line-height-alt:22.5pt;
+	mso-pagination:widow-orphan;
+	background:#222222;
+	border:none;
+	mso-border-alt:solid white 2.25pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:45.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.carousel-caption, li.carousel-caption, div.carousel-caption
+	{mso-style-name:carousel-caption;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#333333;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.hero-unit, li.hero-unit, div.hero-unit
+	{mso-style-name:hero-unit;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-bottom:22.5pt;
+	line-height:22.5pt;
+	mso-pagination:widow-orphan;
+	background:#EEEEEE;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.hide, li.hide, div.hide
+	{mso-style-name:hide;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.show, li.show, div.show
+	{mso-style-name:show;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.vis, li.vis, div.vis
+	{mso-style-name:vis;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#3366CC;}
+p.data, li.data, div.data
+	{mso-style-name:data;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#FF9900;}
+p.hidden, li.hidden, div.hidden
+	{mso-style-name:hidden;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.add-on, li.add-on, div.add-on
+	{mso-style-name:add-on;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.active, li.active, div.active
+	{mso-style-name:active;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.control-label, li.control-label, div.control-label
+	{mso-style-name:control-label;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.controls, li.controls, div.controls
+	{mso-style-name:controls;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.divider, li.divider, div.divider
+	{mso-style-name:divider;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-linkdisabled, li.btn-linkdisabled, div.btn-linkdisabled
+	{mso-style-name:"btn-link\[disabled\]";
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.brand, li.brand, div.brand
+	{mso-style-name:brand;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.divider-vertical, li.divider-vertical, div.divider-vertical
+	{mso-style-name:divider-vertical;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.search-query, li.search-query, div.search-query
+	{mso-style-name:search-query;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-navbar, li.btn-navbar, div.btn-navbar
+	{mso-style-name:btn-navbar;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.arrow, li.arrow, div.arrow
+	{mso-style-name:arrow;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caption, li.caption, div.caption
+	{mso-style-name:caption;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.pull-left, li.pull-left, div.pull-left
+	{mso-style-name:pull-left;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.pull-right, li.pull-right, div.pull-right
+	{mso-style-name:pull-right;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar, li.bar, div.bar
+	{mso-style-name:bar;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar-danger, li.bar-danger, div.bar-danger
+	{mso-style-name:bar-danger;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar-success, li.bar-success, div.bar-success
+	{mso-style-name:bar-success;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar-info, li.bar-info, div.bar-info
+	{mso-style-name:bar-info;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar-warning, li.bar-warning, div.bar-warning
+	{mso-style-name:bar-warning;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.accordion-toggle, li.accordion-toggle, div.accordion-toggle
+	{mso-style-name:accordion-toggle;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.icon-bar, li.icon-bar, div.icon-bar
+	{mso-style-name:icon-bar;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	mso-margin-bottom-alt:auto;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.container1, li.container1, div.container1
+	{mso-style-name:container1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.container2, li.container2, div.container2
+	{mso-style-name:container2;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.container3, li.container3, div.container3
+	{mso-style-name:container3;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span121, li.span121, div.span121
+	{mso-style-name:span121;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span111, li.span111, div.span111
+	{mso-style-name:span111;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span101, li.span101, div.span101
+	{mso-style-name:span101;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span91, li.span91, div.span91
+	{mso-style-name:span91;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span81, li.span81, div.span81
+	{mso-style-name:span81;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span71, li.span71, div.span71
+	{mso-style-name:span71;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span61, li.span61, div.span61
+	{mso-style-name:span61;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span51, li.span51, div.span51
+	{mso-style-name:span51;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span41, li.span41, div.span41
+	{mso-style-name:span41;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span31, li.span31, div.span31
+	{mso-style-name:span31;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span21, li.span21, div.span21
+	{mso-style-name:span21;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.span13, li.span13, div.span13
+	{mso-style-name:span13;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset121, li.offset121, div.offset121
+	{mso-style-name:offset121;
+	mso-style-unhide:no;
+	margin-left:1371.45pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset111, li.offset111, div.offset111
+	{mso-style-name:offset111;
+	mso-style-unhide:no;
+	margin-left:17.45in;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset101, li.offset101, div.offset101
+	{mso-style-name:offset101;
+	mso-style-unhide:no;
+	margin-left:1147.4pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset91, li.offset91, div.offset91
+	{mso-style-name:offset91;
+	mso-style-unhide:no;
+	margin-left:1032.35pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset81, li.offset81, div.offset81
+	{mso-style-name:offset81;
+	mso-style-unhide:no;
+	margin-left:923.4pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset71, li.offset71, div.offset71
+	{mso-style-name:offset71;
+	mso-style-unhide:no;
+	margin-left:808.3pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset61, li.offset61, div.offset61
+	{mso-style-name:offset61;
+	mso-style-unhide:no;
+	margin-left:699.35pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset51, li.offset51, div.offset51
+	{mso-style-name:offset51;
+	mso-style-unhide:no;
+	margin-left:584.25pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset41, li.offset41, div.offset41
+	{mso-style-name:offset41;
+	mso-style-unhide:no;
+	margin-left:475.3pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset31, li.offset31, div.offset31
+	{mso-style-name:offset31;
+	mso-style-unhide:no;
+	margin-left:360.2pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset21, li.offset21, div.offset21
+	{mso-style-name:offset21;
+	mso-style-unhide:no;
+	margin-left:251.25pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.offset13, li.offset13, div.offset13
+	{mso-style-name:offset13;
+	mso-style-unhide:no;
+	margin-left:136.2pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.uneditable-input1, li.uneditable-input1, div.uneditable-input1
+	{mso-style-name:uneditable-input1;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	background:#FCFCFC;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#999999;}
+p.uneditable-input2, li.uneditable-input2, div.uneditable-input2
+	{mso-style-name:uneditable-input2;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	background:#FCFCFC;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#999999;}
+p.dropdown-menu1, li.dropdown-menu1, div.dropdown-menu1
+	{mso-style-name:dropdown-menu1;
+	mso-style-unhide:no;
+	margin-top:1.5pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	background:white;
+	border:none;
+	mso-border-alt:solid #CCCCCC .75pt;
+	padding:0in;
+	mso-padding-alt:4.0pt 0in 4.0pt 0in;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	display:none;
+	mso-hide:all;}
+p.dropdown-menu2, li.dropdown-menu2, div.dropdown-menu2
+	{mso-style-name:dropdown-menu2;
+	mso-style-unhide:no;
+	margin-top:1.5pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	background:white;
+	border:none;
+	mso-border-alt:solid #CCCCCC .75pt;
+	padding:0in;
+	mso-padding-alt:4.0pt 0in 4.0pt 0in;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	display:none;
+	mso-hide:all;}
+p.add-on1, li.add-on1, div.add-on1
+	{mso-style-name:add-on1;
+	mso-style-unhide:no;
+	margin-left:-.75pt;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#EEEEEE;
+	border:none;
+	mso-border-alt:solid #CCCCCC .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 4.0pt 3.0pt 4.0pt;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.add-on2, li.add-on2, div.add-on2
+	{mso-style-name:add-on2;
+	mso-style-unhide:no;
+	margin-right:-.75pt;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:#EEEEEE;
+	border:none;
+	mso-border-alt:solid #CCCCCC .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 4.0pt 3.0pt 4.0pt;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.active1, li.active1, div.active1
+	{mso-style-name:active1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#A9DBA9;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.active2, li.active2, div.active2
+	{mso-style-name:active2;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#A9DBA9;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn1, li.btn1, div.btn1
+	{mso-style-name:btn1;
+	mso-style-unhide:no;
+	margin-top:0in;
+	margin-right:-.75pt;
+	margin-bottom:0in;
+	margin-left:0in;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-alt:solid #C5C5C5 .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 9.0pt 3.0pt 9.0pt;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#333333;}
+p.btn2, li.btn2, div.btn2
+	{mso-style-name:btn2;
+	mso-style-unhide:no;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:-.75pt;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-alt:solid #C5C5C5 .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 9.0pt 3.0pt 9.0pt;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#333333;}
+p.btn-group1, li.btn-group1, div.btn-group1
+	{mso-style-name:btn-group1;
+	mso-style-unhide:no;
+	margin-left:-.75pt;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.help-inline1, li.help-inline1, div.help-inline1
+	{mso-style-name:help-inline1;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#595959;}
+p.help-inline2, li.help-inline2, div.help-inline2
+	{mso-style-name:help-inline2;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#595959;}
+p.help-inline3, li.help-inline3, div.help-inline3
+	{mso-style-name:help-inline3;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#595959;}
+p.uneditable-input3, li.uneditable-input3, div.uneditable-input3
+	{mso-style-name:uneditable-input3;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	background:#FCFCFC;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#999999;}
+p.uneditable-input4, li.uneditable-input4, div.uneditable-input4
+	{mso-style-name:uneditable-input4;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	background:#FCFCFC;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#999999;}
+p.uneditable-input5, li.uneditable-input5, div.uneditable-input5
+	{mso-style-name:uneditable-input5;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	background:#FCFCFC;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#999999;}
+p.input-prepend1, li.input-prepend1, div.input-prepend1
+	{mso-style-name:input-prepend1;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-prepend2, li.input-prepend2, div.input-prepend2
+	{mso-style-name:input-prepend2;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-prepend3, li.input-prepend3, div.input-prepend3
+	{mso-style-name:input-prepend3;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-append1, li.input-append1, div.input-append1
+	{mso-style-name:input-append1;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-append2, li.input-append2, div.input-append2
+	{mso-style-name:input-append2;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-append3, li.input-append3, div.input-append3
+	{mso-style-name:input-append3;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.hide1, li.hide1, div.hide1
+	{mso-style-name:hide1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	display:none;
+	mso-hide:all;}
+p.hide2, li.hide2, div.hide2
+	{mso-style-name:hide2;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	display:none;
+	mso-hide:all;}
+p.hide3, li.hide3, div.hide3
+	{mso-style-name:hide3;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	display:none;
+	mso-hide:all;}
+p.radio1, li.radio1, div.radio1
+	{mso-style-name:radio1;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.checkbox1, li.checkbox1, div.checkbox1
+	{mso-style-name:checkbox1;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.radio2, li.radio2, div.radio2
+	{mso-style-name:radio2;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.checkbox2, li.checkbox2, div.checkbox2
+	{mso-style-name:checkbox2;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.control-group1, li.control-group1, div.control-group1
+	{mso-style-name:control-group1;
+	mso-style-unhide:no;
+	margin-bottom:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.control-label1, li.control-label1, div.control-label1
+	{mso-style-name:control-label1;
+	mso-style-unhide:no;
+	text-align:right;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.controls1, li.controls1, div.controls1
+	{mso-style-name:controls1;
+	mso-style-unhide:no;
+	margin-left:135.0pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.help-block1, li.help-block1, div.help-block1
+	{mso-style-name:help-block1;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#595959;}
+p.form-actions1, li.form-actions1, div.form-actions1
+	{mso-style-name:form-actions1;
+	mso-style-unhide:no;
+	margin-top:15.0pt;
+	margin-right:0in;
+	margin-bottom:15.0pt;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-top-alt:solid #E5E5E5 .75pt;
+	padding:0in;
+	mso-padding-alt:14.0pt 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.table1, li.table1, div.table1
+	{mso-style-name:table1;
+	mso-style-unhide:no;
+	margin-bottom:15.0pt;
+	mso-pagination:widow-orphan;
+	background:white;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret1, li.caret1, div.caret1
+	{mso-style-name:caret1;
+	mso-style-unhide:no;
+	margin-top:6.0pt;
+	margin-right:0in;
+	margin-bottom:7.5pt;
+	margin-left:1.5pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid black 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.divider1, li.divider1, div.divider1
+	{mso-style-name:divider1;
+	mso-style-unhide:no;
+	margin-top:6.75pt;
+	margin-right:.75pt;
+	margin-bottom:6.75pt;
+	margin-left:.75pt;
+	mso-pagination:widow-orphan;
+	background:#E5E5E5;
+	border:none;
+	mso-border-bottom-alt:solid white .75pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret2, li.caret2, div.caret2
+	{mso-style-name:caret2;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-bottom-alt:solid black 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret3, li.caret3, div.caret3
+	{mso-style-name:caret3;
+	mso-style-unhide:no;
+	margin-top:6.0pt;
+	margin-right:0in;
+	margin-bottom:7.5pt;
+	margin-left:1.5pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-bottom-alt:solid black 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.dropdown-menu3, li.dropdown-menu3, div.dropdown-menu3
+	{mso-style-name:dropdown-menu3;
+	mso-style-unhide:no;
+	margin-top:1.5pt;
+	margin-right:0in;
+	margin-bottom:.75pt;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	background:white;
+	border:none;
+	mso-border-alt:solid #CCCCCC .75pt;
+	padding:0in;
+	mso-padding-alt:4.0pt 0in 4.0pt 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	display:none;
+	mso-hide:all;}
+p.dropdown-menu4, li.dropdown-menu4, div.dropdown-menu4
+	{mso-style-name:dropdown-menu4;
+	mso-style-unhide:no;
+	margin-top:1.5pt;
+	margin-right:0in;
+	margin-bottom:.75pt;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	background:white;
+	border:none;
+	mso-border-alt:solid #CCCCCC .75pt;
+	padding:0in;
+	mso-padding-alt:4.0pt 0in 4.0pt 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	display:none;
+	mso-hide:all;}
+p.nav-header1, li.nav-header1, div.nav-header1
+	{mso-style-name:nav-header1;
+	mso-style-unhide:no;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:8.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#999999;
+	text-transform:uppercase;
+	font-weight:bold;}
+p.caret4, li.caret4, div.caret4
+	{mso-style-name:caret4;
+	mso-style-unhide:no;
+	margin-top:6.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid black 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret5, li.caret5, div.caret5
+	{mso-style-name:caret5;
+	mso-style-unhide:no;
+	margin-top:4.5pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid black 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret6, li.caret6, div.caret6
+	{mso-style-name:caret6;
+	mso-style-unhide:no;
+	margin-top:4.5pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid black 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret7, li.caret7, div.caret7
+	{mso-style-name:caret7;
+	mso-style-unhide:no;
+	margin-top:4.5pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid black 4.5pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret8, li.caret8, div.caret8
+	{mso-style-name:caret8;
+	mso-style-unhide:no;
+	margin-top:4.5pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-bottom-alt:solid black 4.5pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret9, li.caret9, div.caret9
+	{mso-style-name:caret9;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid white 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret10, li.caret10, div.caret10
+	{mso-style-name:caret10;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid white 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret11, li.caret11, div.caret11
+	{mso-style-name:caret11;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid white 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret12, li.caret12, div.caret12
+	{mso-style-name:caret12;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid white 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret13, li.caret13, div.caret13
+	{mso-style-name:caret13;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid white 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret14, li.caret14, div.caret14
+	{mso-style-name:caret14;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid white 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.close1, li.close1, div.close1
+	{mso-style-name:close1;
+	mso-style-unhide:no;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:15.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:black;
+	font-weight:bold;}
+p.divider2, li.divider2, div.divider2
+	{mso-style-name:divider2;
+	mso-style-unhide:no;
+	margin-top:6.75pt;
+	margin-right:.75pt;
+	margin-bottom:6.75pt;
+	margin-left:.75pt;
+	mso-pagination:widow-orphan;
+	background:#E5E5E5;
+	border:none;
+	mso-border-bottom-alt:solid white .75pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret15, li.caret15, div.caret15
+	{mso-style-name:caret15;
+	mso-style-unhide:no;
+	margin-top:4.5pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid #0088CC 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret16, li.caret16, div.caret16
+	{mso-style-name:caret16;
+	mso-style-unhide:no;
+	margin-top:4.5pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid #005580 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret17, li.caret17, div.caret17
+	{mso-style-name:caret17;
+	mso-style-unhide:no;
+	margin-top:6.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid black 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret18, li.caret18, div.caret18
+	{mso-style-name:caret18;
+	mso-style-unhide:no;
+	margin-top:4.5pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid white 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret19, li.caret19, div.caret19
+	{mso-style-name:caret19;
+	mso-style-unhide:no;
+	margin-top:6.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid #555555 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.container4, li.container4, div.container4
+	{mso-style-name:container4;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.brand1, li.brand1, div.brand1
+	{mso-style-name:brand1;
+	mso-style-unhide:no;
+	margin-left:-15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:15.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#777777;}
+p.brand2, li.brand2, div.brand2
+	{mso-style-name:brand2;
+	mso-style-unhide:no;
+	margin-left:-15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:15.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#777777;}
+p.divider-vertical1, li.divider-vertical1, div.divider-vertical1
+	{mso-style-name:divider-vertical1;
+	mso-style-unhide:no;
+	margin-top:0in;
+	margin-right:6.75pt;
+	margin-bottom:0in;
+	margin-left:6.75pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-left-alt:solid #F2F2F2 .75pt;
+	mso-border-right-alt:solid white .75pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn3, li.btn3, div.btn3
+	{mso-style-name:btn3;
+	mso-style-unhide:no;
+	margin-top:3.75pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-alt:solid #C5C5C5 .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 9.0pt 3.0pt 9.0pt;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#333333;}
+p.btn-group2, li.btn-group2, div.btn-group2
+	{mso-style-name:btn-group2;
+	mso-style-unhide:no;
+	margin-top:3.75pt;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn4, li.btn4, div.btn4
+	{mso-style-name:btn4;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-alt:solid #C5C5C5 .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 9.0pt 3.0pt 9.0pt;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#333333;}
+p.btn5, li.btn5, div.btn5
+	{mso-style-name:btn5;
+	mso-style-unhide:no;
+	margin-top:0in;
+	margin-right:-.75pt;
+	margin-bottom:0in;
+	margin-left:0in;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-alt:solid #C5C5C5 .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 9.0pt 3.0pt 9.0pt;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#333333;}
+p.btn6, li.btn6, div.btn6
+	{mso-style-name:btn6;
+	mso-style-unhide:no;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:-.75pt;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-alt:solid #C5C5C5 .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 9.0pt 3.0pt 9.0pt;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#333333;}
+p.radio3, li.radio3, div.radio3
+	{mso-style-name:radio3;
+	mso-style-unhide:no;
+	margin-top:3.75pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.checkbox3, li.checkbox3, div.checkbox3
+	{mso-style-name:checkbox3;
+	mso-style-unhide:no;
+	margin-top:3.75pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn7, li.btn7, div.btn7
+	{mso-style-name:btn7;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	text-align:center;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	border:none;
+	mso-border-alt:solid #C5C5C5 .75pt;
+	padding:0in;
+	mso-padding-alt:3.0pt 9.0pt 3.0pt 9.0pt;
+	font-size:10.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#333333;}
+p.input-append4, li.input-append4, div.input-append4
+	{mso-style-name:input-append4;
+	mso-style-unhide:no;
+	margin-top:3.75pt;
+	margin-right:0in;
+	margin-bottom:3.75pt;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.input-prepend4, li.input-prepend4, div.input-prepend4
+	{mso-style-name:input-prepend4;
+	mso-style-unhide:no;
+	margin-top:3.75pt;
+	margin-right:0in;
+	margin-bottom:3.75pt;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	font-size:1.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.search-query1, li.search-query1, div.search-query1
+	{mso-style-name:search-query1;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Helvetica",sans-serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-inner1, li.navbar-inner1, div.navbar-inner1
+	{mso-style-name:navbar-inner1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#FAFAFA;
+	border:none;
+	mso-border-alt:solid #D4D4D4 .25pt;
+	mso-border-bottom-alt:solid #D4D4D4 .75pt;
+	padding:0in;
+	mso-padding-alt:0in 15.0pt 0in 15.0pt;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-inner2, li.navbar-inner2, div.navbar-inner2
+	{mso-style-name:navbar-inner2;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#FAFAFA;
+	border:none;
+	mso-border-alt:solid #D4D4D4 .25pt;
+	mso-border-bottom-alt:solid #D4D4D4 .75pt;
+	padding:0in;
+	mso-padding-alt:0in 15.0pt 0in 15.0pt;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-inner3, li.navbar-inner3, div.navbar-inner3
+	{mso-style-name:navbar-inner3;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#FAFAFA;
+	border:none;
+	mso-border-alt:solid #D4D4D4 .25pt;
+	mso-border-top-alt:solid #D4D4D4 .75pt;
+	padding:0in;
+	mso-padding-alt:0in 15.0pt 0in 15.0pt;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.nav1, li.nav1, div.nav1
+	{mso-style-name:nav1;
+	mso-style-unhide:no;
+	margin-top:0in;
+	margin-right:7.5pt;
+	margin-bottom:0in;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caret20, li.caret20, div.caret20
+	{mso-style-name:caret20;
+	mso-style-unhide:no;
+	margin-top:6.0pt;
+	mso-pagination:widow-orphan;
+	border:none;
+	mso-border-top-alt:solid #0088CC 3.0pt;
+	padding:0in;
+	mso-padding-alt:0in 0in 0in 0in;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.btn-navbar1, li.btn-navbar1, div.btn-navbar1
+	{mso-style-name:btn-navbar1;
+	mso-style-unhide:no;
+	margin-top:0in;
+	margin-right:3.75pt;
+	margin-bottom:7.5pt;
+	margin-left:3.75pt;
+	mso-pagination:widow-orphan;
+	background:#EDEDED;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:white;
+	display:none;
+	mso-hide:all;}
+p.icon-bar1, li.icon-bar1, div.icon-bar1
+	{mso-style-name:icon-bar1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:whitesmoke;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.navbar-inner4, li.navbar-inner4, div.navbar-inner4
+	{mso-style-name:navbar-inner4;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#1B1B1B;
+	border:none;
+	mso-border-alt:solid #252525 .75pt;
+	padding:0in;
+	mso-padding-alt:0in 15.0pt 0in 15.0pt;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.brand3, li.brand3, div.brand3
+	{mso-style-name:brand3;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#999999;}
+p.navbar-text1, li.navbar-text1, div.navbar-text1
+	{mso-style-name:navbar-text1;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	line-height:30.0pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#999999;}
+p.navbar-link1, li.navbar-link1, div.navbar-link1
+	{mso-style-name:navbar-link1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#999999;}
+p.navbar-link2, li.navbar-link2, div.navbar-link2
+	{mso-style-name:navbar-link2;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:white;}
+p.divider-vertical2, li.divider-vertical2, div.divider-vertical2
+	{mso-style-name:divider-vertical2;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.search-query2, li.search-query2, div.search-query2
+	{mso-style-name:search-query2;
+	mso-style-unhide:no;
+	margin-bottom:0in;
+	mso-pagination:widow-orphan;
+	background:#515151;
+	font-size:10.0pt;
+	font-family:"Helvetica",sans-serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:white;}
+p.btn-navbar2, li.btn-navbar2, div.btn-navbar2
+	{mso-style-name:btn-navbar2;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#0E0E0E;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:white;}
+p.close2, li.close2, div.close2
+	{mso-style-name:close2;
+	mso-style-unhide:no;
+	margin-top:1.5pt;
+	line-height:15.0pt;
+	mso-pagination:widow-orphan;
+	font-size:15.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:black;
+	font-weight:bold;}
+p.arrow1, li.arrow1, div.arrow1
+	{mso-style-name:arrow1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.thumbnails1, li.thumbnails1, div.thumbnails1
+	{mso-style-name:thumbnails1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.caption1, li.caption1, div.caption1
+	{mso-style-name:caption1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:#555555;}
+p.media1, li.media1, div.media1
+	{mso-style-name:media1;
+	mso-style-unhide:no;
+	margin-top:11.25pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.pull-left1, li.pull-left1, div.pull-left1
+	{mso-style-name:pull-left1;
+	mso-style-unhide:no;
+	margin-right:7.5pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.pull-right1, li.pull-right1, div.pull-right1
+	{mso-style-name:pull-right1;
+	mso-style-unhide:no;
+	margin-left:7.5pt;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar1, li.bar1, div.bar1
+	{mso-style-name:bar1;
+	mso-style-unhide:no;
+	text-align:center;
+	mso-pagination:widow-orphan;
+	background:#0E90D2;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
+	color:white;}
+p.bar2, li.bar2, div.bar2
+	{mso-style-name:bar2;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#149BDF;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar3, li.bar3, div.bar3
+	{mso-style-name:bar3;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#DD514C;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar-danger1, li.bar-danger1, div.bar-danger1
+	{mso-style-name:bar-danger1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#DD514C;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar4, li.bar4, div.bar4
+	{mso-style-name:bar4;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#5EB95E;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar-success1, li.bar-success1, div.bar-success1
+	{mso-style-name:bar-success1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#5EB95E;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar5, li.bar5, div.bar5
+	{mso-style-name:bar5;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#4BB1CF;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar-info1, li.bar-info1, div.bar-info1
+	{mso-style-name:bar-info1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#4BB1CF;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar6, li.bar6, div.bar6
+	{mso-style-name:bar6;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#FAA732;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.bar-warning1, li.bar-warning1, div.bar-warning1
+	{mso-style-name:bar-warning1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	background:#FAA732;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+p.accordion-toggle1, li.accordion-toggle1, div.accordion-toggle1
+	{mso-style-name:accordion-toggle1;
+	mso-style-unhide:no;
+	mso-pagination:widow-orphan;
+	font-size:13.5pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-size:10.0pt;
+	mso-ansi-font-size:10.0pt;
+	mso-bidi-font-size:10.0pt;
+	mso-font-kerning:0pt;
+	mso-ligatures:none;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Table Normal";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-parent:"";
+	mso-padding-alt:0in 5.4pt 0in 5.4pt;
+	mso-para-margin:0in;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+</style>
+<![endif]-->
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width, initial-scale=1.0">
+<meta name=description content="">
+<meta name=author content="">
+<!-- Le styles --><!-- HTML5 shim, for IE6-8 support of HTML5 elements --><!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="1026"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body bgcolor=white lang=EN-US link="#003399" vlink="#003399" style='tab-interval:
+.5in;word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<div>
+
+<div style='border:none;border-bottom:solid #EEEEEE 1.0pt;mso-border-bottom-alt:
+solid #EEEEEE .75pt;padding:0in 0in 7.0pt 0in;margin-top:15.0pt;margin-bottom:
+22.5pt'>
+
+<h1><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>Your Title Here<o:p></o:p></span></h1>
+
+<p class=MsoNormal style='line-height:15.0pt'><strong><span lang=EN
+style='font-size:15.0pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'>Jordan Harmon and Ved Vyas</span></strong><span lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;
+mso-fareast-font-family:"Times New Roman";color:#333333;mso-ansi-language:EN'><br>
+</span><span lang=EN style='font-size:13.5pt;font-family:"Helvetica",sans-serif;
+mso-fareast-font-family:"Times New Roman";color:#333333;mso-ansi-language:EN'>Fall
+2026 ECE 4554/5554 Computer Vision: Course Project</span><span lang=EN
+style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><br>
+</span><span lang=EN style='font-size:13.5pt;font-family:"Helvetica",sans-serif;
+mso-fareast-font-family:"Times New Roman";color:#333333;mso-ansi-language:EN'>Virginia
+Tech</span><span lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;
+mso-fareast-font-family:"Times New Roman";color:#333333;mso-ansi-language:EN'> <o:p></o:p></span></p>
+
+<div class=MsoNormal align=center style='margin-top:15.0pt;margin-right:0in;
+margin-bottom:15.0pt;margin-left:0in;text-align:center;line-height:15.0pt'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'>Please see <a
+href="http://vision.cs.utexas.edu/projects/adapted_attributes/">this</a> for an
+example of how to lay out the various details of your project. You may need to
+provide more details than this, because you will not be submitting an
+associated paper to accompany the webpage. So the page should be
+self-contained. <o:p></o:p></span></p>
+
+<!-- Goal -->
+
+<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>Abstract<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'>One or two sentences on the motivation
+behind the problem you are solving. One or two sentences describing the
+approach you took. One or two sentences on the main result you obtained. <br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- figure -->
+
+<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>Teaser figure<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'>A figure that conveys the main idea behind
+the project or the main application being addressed. <br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- Main Illustrative Figure -->
+
+<p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=546 height=97 id="_x0000_i1032" src=mainfig.png></span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'><br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- Introduction -->
+
+<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>Introduction<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'>Motivation behind the problem you are
+solving, what applications it has, any brief background on the particular
+domain you are working in (if not regular RBG photographs), etc. If you are
+using a new way to solve an existing problem, briefly mention and describe the
+existing approaches and tell us how your approach is new. <br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- Approach -->
+
+<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>Approach<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'>Describe very clearly and systematically
+your approach to solve the problem. Tell us exactly what existing
+implementations you used to build your system. Tell us what obstacles you faced
+and how you addressed them. Justify any design choices or judgment calls you
+made in your approach. <br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- Results -->
+
+<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>Experiments and results<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'>Provide details about the experimental set
+up (number of images/videos, number of datasets you experimented with,
+train/test split if you used machine learning algorithms, etc.). Describe the
+evaluation metrics you used to evaluate how well your approach is working.
+Include clear figures and tables, as well as illustrative qualitative examples
+if appropriate. Be sure to include obvious baselines to see if your approach is
+doing better than a naive approach (e.g. for classification accuracy, how well
+would a classifier do that made random decisions?). Also discuss any parameters
+of your algorithms, and tell us how you set the values of those parameters. You
+can also show us how the performance varies as you change those parameter
+values. Be sure to discuss any trends you see in your results, and explain why
+these trends make sense. Are the results as expected? Why? <br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- Main Results Figure -->
+
+<p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=1562 height=415 id="_x0000_i1031" src=results.png></span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'><br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- Results -->
+
+<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>Qualitative results<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'>Show several visual examples of
+inputs/outputs of your system (success cases and failures) that help us better
+understand your approach. <br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- Main Results Figure -->
+
+<p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=960 height=576 id="_x0000_i1030" src="qual_results.png"></span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'><br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- Conclusion -->
+
+<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>Conclusion<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'>This report has described .... Briefly
+summarize what you have done. <br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- References -->
+
+<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>References<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:15.0pt'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'>Provide a list of
+references to other work that supported your project. <o:p></o:p></span></p>
+
+<div class=MsoNormal align=center style='margin-top:15.0pt;margin-right:0in;
+margin-bottom:15.0pt;margin-left:0in;text-align:center;line-height:15.0pt'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p><span lang=EN style='font-family:"Helvetica",sans-serif;color:#333333;
+mso-ansi-language:EN'><footer>© Names of Team Members Here<o:p></o:p></span></p>
+
+</div>
+
+</div>
+
+</footer>
+
+<p class=MsoNormal style='margin-bottom:12.0pt;line-height:15.0pt'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p>&nbsp;</o:p></span></p>
+
+</div>
+
+</body>
+
+</html>

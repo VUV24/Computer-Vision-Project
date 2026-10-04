@@ -4716,7 +4716,7 @@ solid #EEEEEE .75pt;padding:0in 0in 7.0pt 0in;margin-top:15.0pt;margin-bottom:
 22.5pt'>
 
 <h1><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
-Helvetica;color:#333333;mso-ansi-language:EN'>Your Title Here<o:p></o:p></span></h1>
+Helvetica;color:#333333;mso-ansi-language:EN'>Basketball Shot Tracking: Makes and Misses<o:p></o:p></span></h1>
 
 <p class=MsoNormal style='line-height:15.0pt'><strong><span lang=EN
 style='font-size:15.0pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
@@ -4741,7 +4741,7 @@ lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-f
 
 </span></div>
 
-<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+<!--<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
 color:#333333;mso-ansi-language:EN'>Please see <a
 href="http://vision.cs.utexas.edu/projects/adapted_attributes/">this</a> for an
@@ -4749,10 +4749,10 @@ example of how to lay out the various details of your project. You may need to
 provide more details than this, because you will not be submitting an
 associated paper to accompany the webpage. So the page should be
 self-contained. <o:p></o:p></span></p>
-
+-->
 <!-- Goal -->
 
-<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+<!--<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
 Helvetica;color:#333333;mso-ansi-language:EN'>Abstract<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
@@ -4766,9 +4766,10 @@ and tracking and tested by comparing its final outcomes with the actual expected
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
-
+-->
 <!-- figure -->
 
+<!--
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
 Helvetica;color:#333333;mso-ansi-language:EN'>Teaser figure<o:p></o:p></span></h3>
 
@@ -4779,6 +4780,7 @@ the project or the main application being addressed. <br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
+-->
 
 <!-- Main Illustrative Figure -->
 
@@ -4799,15 +4801,16 @@ color:#333333;mso-ansi-language:EN'><br>
 <!-- Introduction -->
 
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
-Helvetica;color:#333333;mso-ansi-language:EN'>Introduction<o:p></o:p></span></h3>
+Helvetica;color:#333333;mso-ansi-language:EN'>Problem Statement<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>Motivation behind the problem you are
-solving, what applications it has, any brief background on the particular
-domain you are working in (if not regular RBG photographs), etc. If you are
-using a new way to solve an existing problem, briefly mention and describe the
-existing approaches and tell us how your approach is new. <br>
+color:#333333;mso-ansi-language:EN'>To the human eye, determining whether a basketball 
+shot went through the rim is an easy task. Our goal is to create a system that can automatically 
+recognize a basketball and the basketball rim. Then, the system will track the ball as it 
+approaches the rim and ultimately determine if the basketball went through the rim, a make, 
+or did not go through the rim, a miss. This goal will be accomplished through object detection 
+and tracking and tested by comparing its final outcomes with the actual expected outcomes of the shots. <br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
@@ -4819,11 +4822,17 @@ Helvetica;color:#333333;mso-ansi-language:EN'>Approach<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>Describe very clearly and systematically
-your approach to solve the problem. Tell us exactly what existing
-implementations you used to build your system. Tell us what obstacles you faced
-and how you addressed them. Justify any design choices or judgment calls you
-made in your approach. <br>
+color:#333333;mso-ansi-language:EN'>We plan to use YOLO, RF-DETR detection model, zero-shot 
+keypoint tracking, and OpenCV to track the player, ball, and rim during the shot to see if the 
+shot made it into the basket or not. A good approach for this will be to break a video clip into 
+individual frames as the ball approaches the rim. The detected position of the ball will be 
+compared to the position of the rim, and based on this movement, the system outputs each shot 
+as a make or a miss.
+
+OpenCV will be used to analyze the visual inputs such as images or videos. The YOLO model will show 
+boxes around the basketball and the hoop, and we will implement code to determine if the shot should 
+be considered a make or a miss.
+ <br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>

@@ -4787,7 +4787,7 @@ the project or the main application being addressed. <br>
 <p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
-border=0 width=546 height=97 id="_x0000_i1032" src=mainfig.png></span><span
+border=0 width=546 height=97 id="_x0000_i1032" src=basketball_swish.jpg></span><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
 
@@ -4832,7 +4832,7 @@ as a make or a miss.
 OpenCV will be used to analyze the visual inputs such as images or videos. The YOLO model will show 
 boxes around the basketball and the hoop, and we will implement code to determine if the shot should 
 be considered a make or a miss.
- <br>
+<br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
@@ -4840,28 +4840,35 @@ be considered a make or a miss.
 <!-- Results -->
 
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
-Helvetica;color:#333333;mso-ansi-language:EN'>Experiments and results<o:p></o:p></span></h3>
+Helvetica;color:#333333;mso-ansi-language:EN'>Plans for Experiments<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>Provide details about the experimental set
-up (number of images/videos, number of datasets you experimented with,
-train/test split if you used machine learning algorithms, etc.). Describe the
-evaluation metrics you used to evaluate how well your approach is working.
-Include clear figures and tables, as well as illustrative qualitative examples
-if appropriate. Be sure to include obvious baselines to see if your approach is
-doing better than a naive approach (e.g. for classification accuracy, how well
-would a classifier do that made random decisions?). Also discuss any parameters
-of your algorithms, and tell us how you set the values of those parameters. You
-can also show us how the performance varies as you change those parameter
-values. Be sure to discuss any trends you see in your results, and explain why
-these trends make sense. Are the results as expected? Why? <br>
+color:#333333;mso-ansi-language:EN'>We plan to use these three main references as a starting point 
+for our experiments and to understand the concepts in more detail, and later expand on those using our 
+own code. Success for our project would look like getting about 80% of the shots correct. 
+
+One challenging part of this project that we plan to investigate is the occlusion that occurs when the ball 
+is near the net, rim, backboard, or other players on the court. To collect our own dataset, we will record 
+ourselves shooting a basketball multiple times and note each shot as a make or a miss. 
+
+We intend to perform several experiments. First, we will shoot the ball on a consistent camera angle with a 
+consistent shooting distance from the basket. The shooting angle will also be as consistent as possible, 
+but this may vary slightly. As we shoot, we will change the angle of our shots, the camera angle, and distance 
+from the hoop to see how these factors affect the accuracy of our system.
+
+The experiments are expected to reveal that the system performs best when the ball and the hoop are always visible,
+ and when the camera angle is consistent. Overall accuracy is expected to decrease as when the basketball is heavily 
+ occluded and the shooting conditions are adjusted. We are not completely certain of the exact impact that these 
+ factors will have on the make or miss accuracy, for this will be seen as we conduct our experiments.
+<br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
 
 <!-- Main Results Figure -->
 
+<!--
 <p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
@@ -4875,9 +4882,11 @@ color:#333333;mso-ansi-language:EN'><br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
+-->
 
 <!-- Results -->
 
+<!--
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
 Helvetica;color:#333333;mso-ansi-language:EN'>Qualitative results<o:p></o:p></span></h3>
 
@@ -4889,9 +4898,11 @@ understand your approach. <br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
+-->
 
 <!-- Main Results Figure -->
 
+<!--
 <p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
@@ -4905,9 +4916,11 @@ color:#333333;mso-ansi-language:EN'><br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
+-->
 
 <!-- Conclusion -->
 
+<!--
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
 Helvetica;color:#333333;mso-ansi-language:EN'>Conclusion<o:p></o:p></span></h3>
 
@@ -4918,6 +4931,7 @@ summarize what you have done. <br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
+-->
 
 <!-- References -->
 
@@ -4926,8 +4940,10 @@ Helvetica;color:#333333;mso-ansi-language:EN'>References<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='margin-bottom:12.0pt;line-height:15.0pt'><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#333333;mso-ansi-language:EN'>Provide a list of
-references to other work that supported your project. <o:p></o:p></span></p>
+"Times New Roman";color:#333333;mso-ansi-language:EN'><a 
+href="https://roboflow.com/blog/how-to-build-an-ai-basketball-shot-evaluator">
+Roboflow Local AI Basketball Shot Evaluator</a> <o:p></o:p></span></p>
+
 
 <div class=MsoNormal align=center style='margin-top:15.0pt;margin-right:0in;
 margin-bottom:15.0pt;margin-left:0in;text-align:center;line-height:15.0pt'><span
@@ -4939,7 +4955,7 @@ lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-f
 </span></div>
 
 <p><span lang=EN style='font-family:"Helvetica",sans-serif;color:#333333;
-mso-ansi-language:EN'><footer>© Names of Team Members Here<o:p></o:p></span></p>
+mso-ansi-language:EN'><footer>© Jordan Harmon and Ved Vyas<o:p></o:p></span></p>
 
 </div>
 

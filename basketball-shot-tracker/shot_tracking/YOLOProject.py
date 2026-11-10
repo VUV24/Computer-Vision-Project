@@ -2,13 +2,17 @@ import cv2
 from ultralytics import YOLO
 import numpy as np
 import time
+import os
 
-cap = cv2.VideoCapture("test.MOV")
+# Resolve files relative to this script, not the current working directory
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+
+cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "NathanBBall.mov"))
 class_label_map = {
     0: "basketball",
     1: "rim"
 }
-model = YOLO("best.pt")
+model = YOLO(os.path.join(SCRIPT_DIR, "best.pt"))
 
 # Get video properties
 fps = cap.get(cv2.CAP_PROP_FPS)
@@ -17,7 +21,7 @@ height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
 
 # Define the codec and create VideoWriter object
 fourcc = cv2.VideoWriter_fourcc(*"mp4v")
-out = cv2.VideoWriter("output.mp4", fourcc, fps, (width, height))
+out = cv2.VideoWriter(os.path.join(SCRIPT_DIR, "output.mp4"), fourcc, fps, (width, height))
 
 start_time = time.time()
 prevY = 0
@@ -58,12 +62,12 @@ while True:
                             score = var[2]
                             x = var[0]
                             y = var[1]
-                cv2.putText(frame, f"Rim Height: {rimY}", (800,500), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
-                cv2.putText(frame, f"Rim X: {rimX}", (800,400), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
-                cv2.putText(frame, f"Prev Ball X: {prevX}", (800,300), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
-                cv2.putText(frame, f"Prev ball: {prevY}", (800,200), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
-                cv2.putText(frame, f"Shots Made: {counter}", (800,600), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
-                cv2.putText(frame, f"Shots Missed: {miss_counter}", (800,700), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
+                cv2.putText(frame, f"Rim Height: {rimY}", (600,200), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
+                cv2.putText(frame, f"Rim X: {rimX}", (600,150), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
+                cv2.putText(frame, f"Prev Ball X: {prevX}", (600,100), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
+                cv2.putText(frame, f"Prev ball: {prevY}", (600,50), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
+                cv2.putText(frame, f"Shots Made: {counter}", (600,250), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
+                cv2.putText(frame, f"Shots Missed: {miss_counter}", (600,300), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
                 if counter > 0 or miss_counter > 0:
                     cv2.putText(frame, f"Percent Made: {round(counter / (miss_counter + counter), 2) * 100}%", (800,800), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
                 if y > rimY and prevY < rimY:

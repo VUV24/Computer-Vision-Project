@@ -46,7 +46,8 @@ while True:
     poslistY = []
     basketball_count = []
     for cls, bbox, score in zip(classes, bboxes, scores):
-        (x, y, x2, y2) = bbox
+        (x, y, x2, y2) = bbox #could do this where  it looks at the center of the ball instead of 
+                              #looking at the top left corner which it currently does
         if cls in class_label_map and score > 0.7:
             label = class_label_map[cls]
             confidence = f"{score:.2f}"  # Convert confidence score to string with 2 decimal places
@@ -65,11 +66,11 @@ while True:
                 cv2.putText(frame, f"Rim Height: {rimY}", (600,200), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
                 cv2.putText(frame, f"Rim X: {rimX}", (600,150), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
                 cv2.putText(frame, f"Prev Ball X: {prevX}", (600,100), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
-                cv2.putText(frame, f"Prev ball: {prevY}", (600,50), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
+                cv2.putText(frame, f"Prev ball Y: {prevY}", (600,50), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
                 cv2.putText(frame, f"Shots Made: {counter}", (600,250), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
                 cv2.putText(frame, f"Shots Missed: {miss_counter}", (600,300), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
                 if counter > 0 or miss_counter > 0:
-                    cv2.putText(frame, f"Percent Made: {round(counter / (miss_counter + counter), 2) * 100}%", (800,800), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
+                    cv2.putText(frame, f"Percent Made: {round(counter / (miss_counter + counter), 2) * 100}%", (600,350), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
                 if y > rimY and prevY < rimY:
                     cv2.putText(frame, f"Ball height: {y}", (200,200), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
                     cv2.putText(frame, f"Rim height: {rimY}", (200,300), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
@@ -77,11 +78,13 @@ while True:
                         cv2.putText(frame, "IN", (500,500), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)  
                         if elapsed_time > 5:
                             counter += 1
+                            print("Shots Made Counter: ", counter)
                             start_time = time.time()
                         break  
                     else:
                         if elapsed_time > 4:
                             miss_counter += 1
+                            print("Shots Missed Counter: ", miss_counter)
                             start_time = time.time()
                         cv2.putText(frame, "OUT", (500,500), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)  
                 prevX = x
@@ -105,6 +108,8 @@ while True:
 
     time.sleep(0.000001)
 
+print("Shots Made Counter: ", counter)
+print("Shots Missed Counter: ", miss_counter)
 cap.release()
 out.release()  # Release the VideoWriter
 cv2.destroyAllWindows()

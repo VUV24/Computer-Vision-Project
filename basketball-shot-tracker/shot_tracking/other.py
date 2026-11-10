@@ -3,7 +3,7 @@ from ultralytics import YOLO
 import numpy as np
 import time
 
-cap = cv2.VideoCapture("DairyCourts.MOV")
+cap = cv2.VideoCapture("NathanBBall.MOV")
 class_label_map = {
     0: "basketball",
     1: "rim"
@@ -14,6 +14,9 @@ model = YOLO("best.pt")
 fps = cap.get(cv2.CAP_PROP_FPS)
 width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
 height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+
+print("Video width:", width)
+print("Video height:", height)
 
 # Define the codec and create VideoWriter object
 fourcc = cv2.VideoWriter_fourcc(*"mp4v")
@@ -32,7 +35,7 @@ while True:
     if not ret:
         break
 
-    results = model(frame, device="mps")
+    results = model(frame, device="cpu")
     result = results[0]
     bboxes = np.array(result.boxes.xyxy.cpu(), dtype="int")
     classes = np.array(result.boxes.cls.cpu(), dtype="int")
@@ -90,8 +93,7 @@ while True:
             cv2.rectangle(frame, (x, y), (x2, y2), (0, 0, 255), 2)
             cv2.putText(frame, text, (x, y - 5), cv2.FONT_HERSHEY_PLAIN, 2, (0, 0, 255), 2)
 
-        
-
+    
     out.write(frame)  # Write the frame with detections to the output video
 
     cv2.imshow("Imp", frame)

@@ -102,8 +102,8 @@ while True:
             if label == 'basketball':
                 cv2.circle(frame, (center_x, center_y), 4, (0, 255, 0), -1)
             else:
-                rimX = center_x
-                rimY = center_y
+                #rimX = center_x
+                #rimY = center_y
                 cv2.circle(frame, (center_x, center_y), 4, (255, 0, 0), -1)
         
 

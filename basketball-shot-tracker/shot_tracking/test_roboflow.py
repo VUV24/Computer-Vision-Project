@@ -19,8 +19,8 @@ client = InferenceHTTPClient(
     #api_key_transport="header"  # header-based auth (inference v1.5.0+)
 #))
 
-cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "NathanBBall.mov"))
-#cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "KlayThompson.mp4"))
+#cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "NathanBBall.mov"))
+cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "KlayThompson.mp4"))
 
 # Get video properties
 fps = cap.get(cv2.CAP_PROP_FPS)

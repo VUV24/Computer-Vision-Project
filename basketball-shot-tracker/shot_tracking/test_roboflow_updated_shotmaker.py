@@ -21,8 +21,8 @@ client = InferenceHTTPClient(
 
 #cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "NathanBBall.mov"))
 #cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "KlayThompson.mp4"))
-#cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "KevinDurant.mp4"))
-cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "LBJ.mp4"))
+cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "topkey.mp4"))
+#cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "LBJ.mp4"))
 
 # Get video properties
 fps = cap.get(cv2.CAP_PROP_FPS)
@@ -45,6 +45,16 @@ rim_tolerance = 1
 #Also a side head on view is bad because the ball passing beside the rim can count as a make.
 #It appears best videos come when standing behind the person shooting the ball so that the camera
 #is lined up directly with the rim.
+#Also can say that the confidence score of a basketball moves up and down accurately which is good.
+#Like in devin booker video the ball in the air is clearly a basketball and has over 0.9
+#but the light in the sky is .43 and the ball in the guys arm is 0.75.
+
+#Can write roboflow training worked so well that it recognized a painting of a rim on the wall
+#with 80 percent confidence.
+
+#Seems that the closer the rim, the more accurate the code and shot maker is.
+
+#The system best identifies the ball when it is moving and when there is no orange background.
 
 #Next step is try different angles when there is only 1 ball and rim
 

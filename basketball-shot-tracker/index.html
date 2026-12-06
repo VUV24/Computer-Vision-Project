@@ -4782,12 +4782,29 @@ the project or the main application being addressed. <br>
 <![endif]><o:p></o:p></span></p>
 -->
 
-<!-- Main Illustrative Figure -->
+<!-- Abstract -->
+
+<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>Abstract<o:p></o:p></span></h3>
+
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'>In basketball, to evaluate a player's shooting performance, 
+the shots need to be tracked manually. To address this, we have built an automated basketball shot 
+tracker that counts the number of shots made and missed during a provided video. We trained a RF-DETR 
+model using Roboflow and used OpenCV and Python code to check if the ball went through the rim. 
+The main result obtained was about a 75-80% success rate on various videos with different camera angles producing 
+different success rates. <br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- Teaser Figure -->
 
 <p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
-border=0 width=546 height=97 id="_x0000_i1032" src=title_image.webp></span><span
+border=0 width=546 height=97 id="_x0000_i1032" src=teaser_figure.png></span><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
 
@@ -4801,16 +4818,31 @@ color:#333333;mso-ansi-language:EN'><br>
 <!-- Introduction -->
 
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
-Helvetica;color:#333333;mso-ansi-language:EN'>Problem Statement<o:p></o:p></span></h3>
+Helvetica;color:#333333;mso-ansi-language:EN'>Introduction<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>To the human eye, determining whether a basketball 
-shot went through the rim is an easy task. Our goal is to create a system that can automatically 
-recognize a basketball and the basketball rim. Then, the system will track the ball as it 
-approaches the rim and ultimately determine if the basketball went through the rim, a make, 
-or did not go through the rim, a miss. This goal will be accomplished through object detection 
-and tracking and tested by comparing its final outcomes with the actual expected outcomes of the shots. <br>
+color:#333333;mso-ansi-language:EN'>We both enjoy watching and playing basketball, so we 
+thought it would be a great idea to apply our computer vision knowledge to the basketball world. 
+Basketball is a sport in which shooting accuracy plays a major role in evaluating how well a player performed. 
+However, manually recording a player's shots made and missed shots during practice can be time consuming. 
+ <br>
+ <br>
+The particular application of computer vision that we are focusing on is object detection 
+which allows models to identify specific objects and determine their locations within an image. 
+In sports analytics, particularly basketball, this can be used to evaluate game footage, 
+track player movements, and analyze overall performance. 
+ <br>
+ <br>
+Computer vision gave us an opportunity to automate the process of tracking basketball shooting 
+statistics by using video footage to identify basketballs and rims and then analyze the movement 
+of the ball as it approaches the rim. Object detection models can locate these objects using 
+individual video frames which allows our system to monitor the ball throughout its shot path 
+and determine whether a shot went through the rim. This automated shot tracking system could be 
+very useful for players evaluating their shooting statistics, coaches reviewing practice sessions, 
+or teams collecting performance data without requiring a member of the team to manually record and 
+note every attempt.
+ <br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
@@ -4839,85 +4871,90 @@ Helvetica;color:#333333;mso-ansi-language:EN'>Approach<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>We plan to use YOLO, RF-DETR detection model, zero-shot 
-keypoint tracking, and OpenCV to track the player, ball, and rim during the shot to see if the 
-shot made it into the basket or not. A good approach for this will be to break a video clip into 
-individual frames as the ball approaches the rim. The detected position of the ball will be 
-compared to the position of the rim, and based on this movement, the system outputs each shot 
-as a make or a miss.
-
-OpenCV will be used to analyze the visual inputs such as images or videos. The YOLO model will show 
-boxes around the basketball and the hoop, and we will implement code to determine if the shot should 
-be considered a make or a miss.
+color:#333333;mso-ansi-language:EN'>First, we looked at what had already been done, 
+specifically in a previous project done three years ago by students at Texas A&M University. [1] 
+Their project was not complete, and their object detection model could not correctly identify the 
+basketball and the rim, so their shot tracker was not functioning at all. The only functionality 
+that we used from the Texas A&M project was their input video and a few general code lines such as d
+rawing circles, drawing rectangles, and closing video windows.
+ <br>
+ <br>
+We trained our own RF-DETR model on Roboflow to detect two classes, a basketball and a rim. We chose an RF-DETR model 
+because it is designed for object detection and provides bounding boxes, class labels, and confidence scores. 
+Also, by using a Roboflow model, it allowed us to manage our dataset, train the model, and combine the outputs in our Python 
+code through a provided workflow. After training was completed, we used the model along with our own logic and some 
+of the previous students' logic to make a functioning shot detector. OpenCV was used to process the input video, 
+receive the model's predictions, and display the labels and text on the screen. 
+ <br>
+ <br>
+The previous students' logic included checking if the ball's y value crossed the rim's y value, and also checking 
+that the ball's x value was within the rim's boundary. The logic seems sound, but since the tracking never worked 
+in the first place, no shots were counted. The way we implemented it was by having two main regions we kept track of. 
+The first region was located above and near the rim. This region was used to identify total shot attempts, for if a 
+ball ever entered this region, then it would be counted as one shot. The second region was below the rim and was used 
+to determine if a shot went through the rim. The general process went if the ball is detected above the rim and then moves 
+below the rim within a reasonable amount of frames, the system would count the shot as a make. Missed shots were calculated 
+by subtracting the number of made shots from the total shot attempts. 
+ <br>
+ <br>
+During our project, we encountered several obstacles involving object detection and camera positioning. For videos that had 
+multiple basketballs or rims, the program had a difficult time determining which objects it should track. Camera angles were 
+also important because this affected the accuracy of the entire shot detection. Specifically, when the ball would appear to pass 
+by the rim rather than just going straight through it. To address these problems, we tested our system on many videos with 
+different angles with some videos even changing angles throughout one video. It was found that videos that had a single 
+rim and basketball produced the most reliable results.
 <br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
 
 
-<!-- Main Results Figure -->
-
-
-<p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
-lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
-border=0 width=546 height=97 id="_x0000_i1031" src=experiments_image.avif></span><span
-lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
-
-<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
-10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'><br>
-<br style='mso-special-character:line-break'>
-<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
-<![endif]><o:p></o:p></span></p>
-
-
-<!-- Results -->
+<!-- Experiments and Results -->
 
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
-Helvetica;color:#333333;mso-ansi-language:EN'>Plans for Experiments<o:p></o:p></span></h3>
+Helvetica;color:#333333;mso-ansi-language:EN'>Experiments and Results<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>We plan to use these three main references as a starting point 
-for our experiments and to understand the concepts in more detail, and later expand on those using our 
-own code. Success for our project would look like getting about 80% of the shots correct. 
-
-One challenging part of this project that we plan to investigate is the occlusion that occurs when the ball 
-is near the net, rim, backboard, or other players on the court. To collect our own dataset, we will record 
-ourselves shooting a basketball multiple times and note each shot as a make or a miss. 
-
-We intend to perform several experiments. First, we will shoot the ball on a consistent camera angle with a 
-consistent shooting distance from the basket. The shooting angle will also be as consistent as possible, 
-but this may vary slightly. As we shoot, we will change the angle of our shots, the camera angle, and distance 
-from the hoop to see how these factors affect the accuracy of our system.
-
-The experiments are expected to reveal that the system performs best when the ball and the hoop are always visible,
-and when the camera angle is consistent. Overall accuracy is expected to decrease as when the basketball is heavily 
-occluded and the shooting conditions are adjusted. We are not completely certain of the exact impact that these 
-factors will have on the make or miss accuracy, for this will be seen as we conduct our experiments.
+color:#333333;mso-ansi-language:EN'>To train the model on Roboflow, we used a dataset of 
+657 total images, taken from various basketball videos which were split into individual frames. 
+We then used the “Auto Label and Review” function to annotate the images, which we also 
+manually checked. We used a train/test/validation split of about 76%/8%/16%, respectively.
+ <br>
+ <br>
+To evaluate our approach, we ran the script and manually counted all of the shots, and compared 
+it to what our model counted. A common trend that we see in our result is that the shot counts 
+as a made shot if it happens to cross directly in between the camera and the rim, when looking 
+at the rim from the side. The result is pretty much as expected, with the model accurately 
+classifying shots X% of the time. This is because our approach is not extremely complex, 
+so some misclassifications are bound to happen.
 <br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
 
+<!-- Results Video -->
+<div style="text-align: center;">
+	<video width="600" height="400" controls>
+		<source src="new-Nathan-output.mp4" type="video/mp4">
+	Your browser does not support the video tag.
+	</video>
+</div>
 
-<!-- Results -->
 
-<!--
+<!-- Qualitative Results -->
+
+
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
 Helvetica;color:#333333;mso-ansi-language:EN'>Qualitative results<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>Show several visual examples of
-inputs/outputs of your system (success cases and failures) that help us better
-understand your approach. <br>
+color:#333333;mso-ansi-language:EN'>TODO: insert captioned images<br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
--->
+
 
 <!-- Main Results Figure -->
 
@@ -4939,18 +4976,24 @@ color:#333333;mso-ansi-language:EN'><br>
 
 <!-- Conclusion -->
 
-<!--
+
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
 Helvetica;color:#333333;mso-ansi-language:EN'>Conclusion<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>This report has described .... Briefly
-summarize what you have done. <br>
+color:#333333;mso-ansi-language:EN'>This report has described how our basketball shot tracker 
+was trained and implemented, and how it performed in the very end. Something that could have made 
+our approach better was finding a way to check if the ball actually went through the rim, 
+especially during occluded cases like when the camera is in the corner, and the ball 
+passes between the camera and the rim. An idea we had was to check if the net actually 
+moves when a shot is counted. This idea also has its flaws because the net could move even 
+when the ball does not go through the rim in reality, but the model thinks it does. 
+<br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
--->
+
 
 <!-- References -->
 
@@ -4959,24 +5002,9 @@ Helvetica;color:#333333;mso-ansi-language:EN'>References<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='margin-bottom:12.0pt;line-height:15.0pt'><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#333333;mso-ansi-language:EN'> GeeksforGeeks, “Object Detection with YOLO and OpenCV,” 
-May 28, 2024. <a href="https://www.geeksforgeeks.org/computer-vision/object-detection-with-yolo-and-opencv/">
-https://www.geeksforgeeks.org/computer-vision/object-detection-with-yolo-and-opencv/</a>,
-(accessed October 4, 2026).<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-bottom:12.0pt;line-height:15.0pt'><span
-lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#333333;mso-ansi-language:EN'> D. Kim, “Basketball Shot Tracker.” 
+"Times New Roman";color:#333333;mso-ansi-language:EN'> [1] D. Kim, “Basketball Shot Tracker.” 
 <a href="https://github.com/AggieSportsAnalytics/ShotTracker">https://github.com/AggieSportsAnalytics/ShotTracker</a>, 
 (accessed October 4, 2026).<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-bottom:12.0pt;line-height:15.0pt'><span
-lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#333333;mso-ansi-language:EN'> A. Shah, “How to Build an AI Basketball Shot Evaluator.” 
-<a href="https://roboflow.com/blog/how-to-build-an-ai-basketball-shot-evaluator">
-https://roboflow.com/blog/how-to-build-an-ai-basketball-shot-evaluator</a>,
-(accessed October 4, 2026).
-<o:p></o:p></span></p>
 
 <div class=MsoNormal align=center style='margin-top:15.0pt;margin-right:0in;
 margin-bottom:15.0pt;margin-left:0in;text-align:center;line-height:15.0pt'><span

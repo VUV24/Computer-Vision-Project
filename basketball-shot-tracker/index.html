@@ -4741,47 +4741,6 @@ lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-f
 
 </span></div>
 
-<!--<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
-10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>Please see <a
-href="http://vision.cs.utexas.edu/projects/adapted_attributes/">this</a> for an
-example of how to lay out the various details of your project. You may need to
-provide more details than this, because you will not be submitting an
-associated paper to accompany the webpage. So the page should be
-self-contained. <o:p></o:p></span></p>
--->
-<!-- Goal -->
-
-<!--<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
-Helvetica;color:#333333;mso-ansi-language:EN'>Abstract<o:p></o:p></span></h3>
-
-<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
-10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>To the human eye, determining whether a basketball 
-shot went through the rim is an easy task. Our goal is to create a system that can automatically 
-recognize a basketball and the basketball rim. Then, the system will track the ball as it 
-approaches the rim and ultimately determine if the basketball went through the rim, a make, 
-or did not go through the rim, a miss. This goal will be accomplished through object detection 
-and tracking and tested by comparing its final outcomes with the actual expected outcomes of the shots. <br>
-<br style='mso-special-character:line-break'>
-<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
-<![endif]><o:p></o:p></span></p>
--->
-<!-- figure -->
-
-<!--
-<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
-Helvetica;color:#333333;mso-ansi-language:EN'>Teaser figure<o:p></o:p></span></h3>
-
-<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
-10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>A figure that conveys the main idea behind
-the project or the main application being addressed. <br>
-<br style='mso-special-character:line-break'>
-<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
-<![endif]><o:p></o:p></span></p>
--->
-
 <!-- Abstract -->
 
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
@@ -4847,23 +4806,6 @@ note every attempt.
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
 
-<!-- Main Results Figure -->
-
-
-<p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
-lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
-border=0 width=546 height=97 id="_x0000_i1031" src=approach_image.webp></span><span
-lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
-
-<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
-10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'><br>
-<br style='mso-special-character:line-break'>
-<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
-<![endif]><o:p></o:p></span></p>
-
 <!-- Approach -->
 
 <h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
@@ -4916,55 +4858,115 @@ Helvetica;color:#333333;mso-ansi-language:EN'>Experiments and Results<o:p></o:p>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>To train the model on Roboflow, we used a dataset of 
-657 total images, taken from various basketball videos which were split into individual frames. 
-We then used the “Auto Label and Review” function to annotate the images, which we also 
-manually checked. We used a train/test/validation split of about 76%/8%/16%, respectively.
+color:#333333;mso-ansi-language:EN'>To train the model on Roboflow, we used a dataset of 657 
+total images, taken from seven different basketball videos which were split into individual 
+frames. We made sure to include several videos of ourselves in the Roboflow dataset as well 
+which gave us freedom to set up the camera angles as we pleased. These videos varied from 
+eye level to ground level camera angles. We wanted to expose the model to as many different 
+circumstances as we could so that we could get the best result when using the trained model.
+ We then used the “Auto Label and Review” function to annotate the images, which we also 
+ manually checked. We used a train/test/validation split of about 76%/8%/16%, respectively.
  <br>
  <br>
-To evaluate our approach, we ran the script and manually counted all of the shots, and compared 
-it to what our model counted. A common trend that we see in our result is that the shot counts 
-as a made shot if it happens to cross directly in between the camera and the rim, when looking 
-at the rim from the side. The result is pretty much as expected, with the model accurately 
-classifying shots X% of the time. This is because our approach is not extremely complex, 
-so some misclassifications are bound to happen.
+The trained model did an excellent job at identifying basketballs and rims. For example, we review this 
+using the following image of Devin Booker shooting a basketball from the corner of the court. 
 <br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
 
-<!-- Results Video -->
-<div style="text-align: center;">
-	<video width="600" height="400" controls>
-		<source src="new-Nathan-output.mp4" type="video/mp4">
-	Your browser does not support the video tag.
-	</video>
-</div>
-
-
-<!-- Qualitative Results -->
-
-
-<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
-Helvetica;color:#333333;mso-ansi-language:EN'>Qualitative results<o:p></o:p></span></h3>
+<p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=546 height=97 id="_x0000_i1031" src=devin_booker.png></span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>TODO: insert captioned images<br>
+color:#333333;mso-ansi-language:EN'><br>In this video, the ball received a confidence 
+score of over 0.90 when clearly visible in the air. In comparison, a black light in the 
+sky is mistaken as a basketball receiving a very low confidence score of 0.42. It was even 
+able to identify basketballs that were slightly occluded by players holding the balls with 
+high confidence. This is a great example that shows that multiple balls can be identified 
+at the same time. It should be noted that the confidence scores were higher the closer 
+they were to the camera. In another test, the model even identified a painting of a 
+basketball rim on a wall with about 80% confidence. Although this was not an intended 
+case for our model, it demonstrates that the model did a great job of identifying visual 
+features that are associated with basketball rims.<br> <br>
+
+To evaluate our approach, we ran the script and manually counted all of the shots, 
+and compared it to what our model counted. We tested videos with different camera 
+positions, distances from the rim, and with several basketballs and rims visible 
+in the footage.With this, we were able to evaluate our object detection model 
+and also the Python logic we wrote. 
+<br> <br>
+A common trend that we see in our result is that the camera angle had a significant 
+impact on the accuracy of the shot tracking. Videos that were recorded from directly 
+behind the shooter produced the best results. 
+
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+<p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'><br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
 
 
-<!-- Main Results Figure -->
-
-<!--
 <p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
-border=0 width=960 height=576 id="_x0000_i1030" src="qual_results.png"></span><span
+border=0 width=546 height=97 id="_x0000_i1032" src=klay_thompson.png></span><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+
+<br>
+In these views, the basketball's general movement pattern and trajectory through the 
+rim was easy for the program to catch. Another angle that worked well for us was videos 
+that were recorded from a direct side view. This angle was great at calculating made shots, 
+but it had its limitations on missed shots. A basketball that passed by the side of the rim 
+could be incorrectly detected as a made shot although it missed. This occurs because our 
+Python code mainly uses the basketball's position relative to the rim in the 2D frame. 
+We track the center of the ball and the center of the rim, so it is not too accurate 
+at determining the ball's actual depth and whether it physically went through the circular hoop. 
+This is the wrong output in terms of what should be classified as a make, but in terms of how we 
+decided what was a make and a miss in the Python code, this output is actually expected. 
+There is a great example of this incorrect make detection in our qualitative results section.
+<br> <br>
+The model tended to identify basketballs a lot better when they were moving and clearly separated 
+from the background. With some backgrounds, specifically those with orange colors, made ball 
+detection more difficult and lowered confidence scores. 
+<br> <br>
+Another limitation appeared when there were multiple basketballs or rims in the same frame. 
+The current iteration of Python code does not individually track multiple basketballs or frames. 
+Due to this, when multiple objects of the same class are detected, the program can select the 
+wrong object which can lead to incorrect results. We can use the following Lebron James image as an example. 
+<br>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=546 height=97 id="_x0000_i1032" src=LBJ_image.png></span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+<br>
+Prior to this frame in the video, the player was standing in the corner shooting a singular 
+basketball on a singular rim. During that time, the program correctly identified four made shots 
+on four total shots. However, as soon as additional basketballs and rims appeared, the shot-tracking 
+results became less accurate. If we take a look at the rim on the right side of the image, we can see 
+a yellow box around the rim which is the scoring region that identifies make and misses. However, 
+the player is shooting the ball on the left rim which we can see has no scoring region. The system 
+can still identify makes and misses, but the results are less reliable.
+<br><br>
+Overall, our experiments demonstrated that the object detection model was extremely accurate when identifying 
+rims and basketballs, however, that accuracy depended heavily on the video conditions. Distance from the rim, 
+camera position, background scenery, and the number of objects of one specific class in a frame all impacted the results. 
+These trends were to be expected as our Python code uses 2D positioning of the detected objects to decide makes and misses. 
+The system is the most useful when the video is recorded from a consistent camera position with one clear basketball and rim.
+
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
@@ -4972,7 +4974,108 @@ color:#333333;mso-ansi-language:EN'><br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
 <![endif]><o:p></o:p></span></p>
--->
+
+<!-- Results Video -->
+<div style="text-align: center;">
+	<iframe width="600" height="400"
+    	src="https://www.youtube.com/embed/4zDJBhFJ6wI">
+	</iframe>
+</div>
+<p class=MsoNormal style='line-height:15.0pt; text-align: center;'><span lang=EN style='font-size:
+10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:#333333;mso-ansi-language:EN'>Full Klay Thompson video <br>
+<br style='mso-special-character:line-break'>
+<![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>
+<![endif]><o:p></o:p></span></p>
+
+<!-- Qualitative Results -->
+
+<h3><span lang=EN style='mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:
+Helvetica;color:#333333;mso-ansi-language:EN'>Qualitative results<o:p></o:p></span></h3>
+
+<div>
+<p class=MsoNormal align=center style='line-height:15.0pt; display: inline-block;'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=500 height=97 id="_x0000_i1030" src="correct_make_Nathan.png">
+<br>
+<span style='font-size:9.5pt;'>Clear make, correctly classified as a make</span>
+</span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+
+<p class=MsoNormal align=center style='line-height:15.0pt; display: inline-block;'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=500 height=97 id="_x0000_i1030" src="incorrect_miss_Nathan.png">
+<br>
+<span style='font-size:9.5pt;'>Clear make, incorrectly classified as a miss</span>
+</span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+
+<p class=MsoNormal align=center style='line-height:15.0pt; display: inline-block;'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=500 height=97 id="_x0000_i1030" src="incorrect_make_Nathan.png">
+<br>
+<span style='font-size:9.5pt;'>Clear miss, incorrectly classified as a make</span>
+</span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+</div>
+
+
+<br>
+
+
+<div>
+<p class=MsoNormal align=center style='line-height:15.0pt; display: inline-block; width:400px; vertical-align:top;'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=400 height=97 id="_x0000_i1030" src="clear_make_blue_court.png">
+<br>
+<span style='font-size:9.5pt;'>Clear make, correctly classified as a make</span>
+</span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+
+
+<p class=MsoNormal align=center style='line-height:15.0pt; display: inline-block; width:500px; vertical-align:top;'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=500 height=97 id="_x0000_i1030" src="clear_make_two_balls.png">
+<br>
+<span style='font-size:9.5pt;'>Clear make, correctly classified as a make even with two balls in the frame</span>
+</span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+
+
+<p class=MsoNormal align=center style='line-height:15.0pt; display: inline-block; width:500px; vertical-align:top;'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=500 height=97 id="_x0000_i1030" src="jordan_occlusion.png">
+<br>
+<span style='font-size:9.5pt;'>Object detection model works on outdoor images as 
+	well, and this is a great example of a ball that is 70% covered by a player 
+	but is still detected by the model.</span>
+</span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+</div>
+
+<p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=700 height=97 id="_x0000_i1032" src=two_rims.png>
+<br>
+<span style='font-size:9.5pt;'>Roboflow dataset image that identifies an occluded ball and rim as well as a rim that is over 100 feet away from the camera.</span>
+</span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
+<br>
+
 
 <!-- Conclusion -->
 
@@ -4982,13 +5085,25 @@ Helvetica;color:#333333;mso-ansi-language:EN'>Conclusion<o:p></o:p></span></h3>
 
 <p class=MsoNormal style='line-height:15.0pt'><span lang=EN style='font-size:
 10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:"Times New Roman";
-color:#333333;mso-ansi-language:EN'>This report has described how our basketball shot tracker 
-was trained and implemented, and how it performed in the very end. Something that could have made 
-our approach better was finding a way to check if the ball actually went through the rim, 
-especially during occluded cases like when the camera is in the corner, and the ball 
-passes between the camera and the rim. An idea we had was to check if the net actually 
-moves when a shot is counted. This idea also has its flaws because the net could move even 
-when the ball does not go through the rim in reality, but the model thinks it does. 
+color:#333333;mso-ansi-language:EN'>This report has described how our basketball shot 
+tracker was developed, trained, and implemented using computer vision. We trained an RF-DETR 
+object detection model in Roboflow to classify and identify basketballs and rims. Then, 
+we used OpenCV and Python to write code to detect the positions of those objects and 
+ultimately decide if a shot should be considered a make or a miss. 
+<br> <br>
+Something that could make our approach better is finding a more reliable way to check if the 
+ball actually went through the rim, especially during occluded cases like when the camera is on the side, 
+and the ball passes between the camera and the rim. An idea we had was to check if the net actually moves 
+when a shot is counted. This idea also has its flaws because the net could move even when the ball does 
+not go through the rim in reality, but the model thinks it does. Another improvement would be implementing 
+object detection and tracking that can distinguish between multiple objects of the same class. Using and 
+maintaining separate identities for each object across several frames would increase the overall accuracy 
+of the model. One final improvement would be training the model on an even larger and more diverse dataset 
+that contains additional camera angles, backgrounds, lighting conditions, and more. This would help increase 
+the overall confidence of the model across many different environments. Ultimately, our project demonstrated 
+that computer vision can be a great tool when applied to basketball analytics while also showing that there is 
+room for improvement and challenges that come with such a system.
+
 <br>
 <br style='mso-special-character:line-break'>
 <![if !supportLineBreakNewLine]><br style='mso-special-character:line-break'>

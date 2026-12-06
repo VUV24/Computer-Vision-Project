@@ -188,10 +188,13 @@ while True:
                 print("SHOT ATTEMPT:", total_counter, "at frame", frame_index)
             attempt_frame = frame_index
 
+        #Copilot helped us in this shot making detection part of our code by helping us understand how to detect
+        #what is a make and what is a miss.
         #Above region tracking that will flow into the else if and say ok
         #was the ball in the above region and then was it in the below region
         #within a few frames. If it was then that means the counts
         #and the made counter should be updated.
+        
         if abs(ball_x - rim_x) < (rim_w / 2) * rim_tolerance and rim_y - 2 * rim_h < ball_y and ball_y < rim_y:
             if above_frame is None:
                 print("BALL ENTERED ABOVE REGION:", frame_index)

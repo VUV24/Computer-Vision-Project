@@ -1,4 +1,4 @@
-# 1. Import the library
+#1. Import the library
 from inference_sdk import InferenceHTTPClient, InferenceConfiguration
 import cv2
 import numpy as np
@@ -10,28 +10,33 @@ import os
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 
-# 2. Connect to your workflow
+#2. Connect to the workflow
 client = InferenceHTTPClient(
     api_url="https://serverless.roboflow.com",
     api_key="1jumzqLeCrIJgt5Gneuq"
 ).configure(InferenceConfiguration())
-    #api_key_transport="header"  # header-based auth (inference v1.5.0+)
+    #api_key_transport="header"  #header-based auth (inference v1.5.0+)
 #))
 
+#This section just identifies the specific video file that we want
+#to run with the roboflow model. Loads the input video.
 cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "NathanBBall.mov"))
 #cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "KlayThompson.mp4"))
 #cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "cornerguy.mp4"))
 #cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "LBJ.mp4"))
 
-# Get video properties
+#Get video properties
 fps = cap.get(cv2.CAP_PROP_FPS)
 width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
 height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
 
-# Define the codec and create VideoWriter object
+#Define the codec and create VideoWriter object
 fourcc = cv2.VideoWriter_fourcc(*"mp4v")
 out = cv2.VideoWriter(os.path.join(SCRIPT_DIR, "output.mp4"), fourcc, fps, (width, height))
 
+#Initialize the different tracking variables and counters that we will
+#use to track the ball, rim, and current frame while
+#the video is running.
 made_counter = 0
 total_counter = 0
 attempt_frame = None
@@ -64,17 +69,19 @@ rim_tolerance = 1
 #Next step is try different angles when there is only 1 ball and rim
 
 
-
-
+#This is the main loop of the project that processes
+#the video one frame at a time until the end of the video.
 while True:
     
     ret, frame = cap.read()
     if not ret:
         break
     frame_index += 1
-# 3. Run your workflow on an image
-    # Retry up to 3 times if the Roboflow server errors (e.g. 502 Bad Gateway)
+#3.Run the workflow on an image
+    #Retry up to 3 times if the Roboflow server errors (e.g. 502 Bad Gateway)
     result = None
+    #For loop basically just sends the frames to Roboflow workflow
+    #for object detection.
     for attempt in range(3):
         try:
             result = client.run_workflow(
@@ -90,15 +97,21 @@ while True:
             print(f"Frame {frame_index}: request failed ({e.__class__.__name__}), retry {attempt + 1}/3")
             time.sleep(1)
 
-    # Still failed after 3 tries: skip detection for this frame but keep the video in sync
+    #Still failed after 3 tries: skip detection for this frame but keep the video in sync
     if result is None:
         cv2.putText(frame, f"Shots Made: {made_counter}", (200, 200), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 0, 255), 2)
         out.write(frame)
         continue
-    #print(result)
-    #break
+
+    #The predictions line extracts the object detection predictions
+    #that Roboflow returns. The ball line resets the basketball variable
+    #before processing an individual frame.    
     predictions = result[0]["predictions"]["predictions"]
     ball = None
+
+    #Go through each detected object (rim and ball) and identify their
+    #coordinates, dimensions for their box around them, labels, and confidence
+    #score.
     for prediction in predictions:
         x = prediction["x"]
         y = prediction["y"]
@@ -108,10 +121,14 @@ while True:
         class_name = prediction["class"]
         confidence = prediction["confidence"]
 
+        #Calculate the coordinates of the bounding boxes that will be placed
+        #around the ball and rim.
         x1 = int(x - w / 2)
         y1 = int(y - h / 2)
         x2 = int(x + w / 2)
         y2 = int(y + h / 2)
+        #Draw center circles for the ball and the rim. Also provides
+        #labels for the label and confidence scores.
         if class_name == "Basketball":
             color = (0, 255, 0)
             ball = (prediction["x"], prediction["y"])
@@ -123,6 +140,8 @@ while True:
 
         label = f"{class_name}: {confidence:.2f}"
 
+        #Display labels, bounding boxes, and confidence scores above the object
+        #in the video.
         cv2.rectangle(frame, (x1, y1), (x2, y2), color, 2)
         cv2.putText(
             frame,
@@ -134,18 +153,20 @@ while True:
             2
         )
 
-    # Runs once per frame, after all detections have been processed
+    #Runs once per frame, after all detections have been processed.
     if ball is not None and rim is not None:
+        
         ball_x, ball_y = ball
         rim_x, rim_y, rim_w, rim_h = rim
-        # Calculate scoring region
+        #Calculate scoring region
         left_boundary = int(rim_x - (rim_w / 2) * rim_tolerance)
         right_boundary = int(rim_x + (rim_w / 2) * rim_tolerance)
 
         top_boundary = int(rim_y - 2 * rim_h)
         bottom_boundary = int(rim_y + 2 * rim_h)
 
-        # Draw scoring region
+        #Draw scoring region as yellow box above and below
+        #the rim.
         cv2.rectangle(
             frame,
             (left_boundary, top_boundary),
@@ -154,6 +175,12 @@ while True:
             2
         )
 
+        #Horizontal distance from the center of the rim must be < 1.5 times
+        #the rim width. Also, vertical position must be above rim but within
+        #1.5 times rim widths of its center.
+        #This is basically just saying was the ball detected near the rim and that 
+        #is what classifies as a shot. If the ball is extremely far
+        #away from the rim, it is not considered a shot.
         in_attempt_zone = abs(ball_x - rim_x) < 1.5 * rim_w and rim_y - 1.5 * rim_w < ball_y < rim_y
         if in_attempt_zone:
             if attempt_frame is None or frame_index - attempt_frame > fps:
@@ -161,6 +188,10 @@ while True:
                 print("SHOT ATTEMPT:", total_counter, "at frame", frame_index)
             attempt_frame = frame_index
 
+        #Above region tracking that will flow into the else if and say ok
+        #was the ball in the above region and then was it in the below region
+        #within a few frames. If it was then that means the counts
+        #and the made counter should be updated.
         if abs(ball_x - rim_x) < (rim_w / 2) * rim_tolerance and rim_y - 2 * rim_h < ball_y and ball_y < rim_y:
             if above_frame is None:
                 print("BALL ENTERED ABOVE REGION:", frame_index)
@@ -179,7 +210,7 @@ while True:
     cv2.putText(frame, f"Total Shots: {total_counter}", (200, 100), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 0, 255), 2)
     cv2.putText(frame, f"Shots Missed: {total_counter - made_counter}", (200, 300), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 0, 255), 2)
 
-    out.write(frame)  # Write the frame with detections to the output video
+    out.write(frame)  #Write the frame with detections to the output video
 
     cv2.imshow("Basketball Video Output", frame)
     key = cv2.waitKey(1)
@@ -187,5 +218,5 @@ while True:
         break
 
 cap.release()
-out.release()  # Release the VideoWriter
+out.release()  #Release the VideoWriter
 cv2.destroyAllWindows()

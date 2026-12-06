@@ -1,7 +1,6 @@
 # 1. Import the library
 from inference_sdk import InferenceHTTPClient, InferenceConfiguration
 import cv2
-from ultralytics import YOLO
 import numpy as np
 import time
 import os
@@ -19,9 +18,9 @@ client = InferenceHTTPClient(
     #api_key_transport="header"  # header-based auth (inference v1.5.0+)
 #))
 
-#cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "NathanBBall.mov"))
+cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "NathanBBall.mov"))
 #cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "KlayThompson.mp4"))
-cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "topkey.mp4"))
+#cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "cornerguy.mp4"))
 #cap = cv2.VideoCapture(os.path.join(SCRIPT_DIR, "LBJ.mp4"))
 
 # Get video properties
@@ -34,6 +33,8 @@ fourcc = cv2.VideoWriter_fourcc(*"mp4v")
 out = cv2.VideoWriter(os.path.join(SCRIPT_DIR, "output.mp4"), fourcc, fps, (width, height))
 
 made_counter = 0
+total_counter = 0
+attempt_frame = None
 frame_index = 0
 above_frame = None
 rim = None
@@ -52,9 +53,13 @@ rim_tolerance = 1
 #Can write roboflow training worked so well that it recognized a painting of a rim on the wall
 #with 80 percent confidence.
 
-#Seems that the closer the rim, the more accurate the code and shot maker is.
+#Seems that the closer the rim, the more accurate the code and shot maker is. Also, works best when
+#rim is lined up with camera or from the side, so a corner three or a free throw or top of the key.
 
 #The system best identifies the ball when it is moving and when there is no orange background.
+
+#For voice over and project can use LBJ video as example where its from the corner with one ball
+#and one rim but then it becomes multiple balls and multiple rims and the shot maker isnt as accurate.
 
 #Next step is try different angles when there is only 1 ball and rim
 
@@ -149,6 +154,13 @@ while True:
             2
         )
 
+        in_attempt_zone = abs(ball_x - rim_x) < 1.5 * rim_w and rim_y - 1.5 * rim_w < ball_y < rim_y
+        if in_attempt_zone:
+            if attempt_frame is None or frame_index - attempt_frame > fps:
+                total_counter += 1
+                print("SHOT ATTEMPT:", total_counter, "at frame", frame_index)
+            attempt_frame = frame_index
+
         if abs(ball_x - rim_x) < (rim_w / 2) * rim_tolerance and rim_y - 2 * rim_h < ball_y and ball_y < rim_y:
             if above_frame is None:
                 print("BALL ENTERED ABOVE REGION:", frame_index)
@@ -164,6 +176,8 @@ while True:
                 above_frame = None
 
     cv2.putText(frame, f"Shots Made: {made_counter}", (200, 200), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 0, 255), 2)
+    cv2.putText(frame, f"Total Shots: {total_counter}", (200, 100), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 0, 255), 2)
+    cv2.putText(frame, f"Shots Missed: {total_counter - made_counter}", (200, 300), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 0, 255), 2)
 
     out.write(frame)  # Write the frame with detections to the output video
 

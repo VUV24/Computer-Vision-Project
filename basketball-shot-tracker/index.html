@@ -4938,10 +4938,11 @@ There is a great example of this incorrect make detection in our qualitative res
 <br> <br>
 The model tended to identify basketballs a lot better when they were moving and clearly separated 
 from the background. With some backgrounds, specifically those with orange colors, made ball 
-detection more difficult and lowered confidence scores. 
+detection more difficult and lowered confidence scores. The description that was given to Roboflow 
+was an orange, circular basketball, so it makes sense that orange colors would disrupt the detection model.
 <br> <br>
 Another limitation appeared when there were multiple basketballs or rims in the same frame. 
-The current iteration of Python code does not individually track multiple basketballs or frames. 
+The current iteration of Python code does not individually track multiple basketballs or rims. 
 Due to this, when multiple objects of the same class are detected, the program can select the 
 wrong object which can lead to incorrect results. We can use the following Lebron James image as an example. 
 <br>
@@ -5051,7 +5052,19 @@ border=0 width=500 height=97 id="_x0000_i1030" src="clear_make_two_balls.png">
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
 
+<p class=MsoNormal align=center style='line-height:15.0pt; display: inline-block; width:500px; vertical-align:top;'><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
+border=0 width=500 height=97 id="_x0000_i1030" src="clear_miss_cornerguy.png">
+<br>
+<span style='font-size:9.5pt;'>Clear miss, correctly classified as a miss</span>
+</span><span
+lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
+"Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
 
+</div>
+
+<div>
 <p class=MsoNormal align=center style='line-height:15.0pt; display: inline-block; width:500px; vertical-align:top;'><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
@@ -5063,9 +5076,9 @@ border=0 width=500 height=97 id="_x0000_i1030" src="jordan_occlusion.png">
 </span><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
-</div>
 
-<p class=MsoNormal align=center style='text-align:center;line-height:15.0pt'><span
+
+<p class=MsoNormal align=center style='line-height:15.0pt; display: inline-block;'><span
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN;mso-no-proof:yes'><img
 border=0 width=700 height=97 id="_x0000_i1032" src=two_rims.png>
@@ -5075,7 +5088,7 @@ border=0 width=700 height=97 id="_x0000_i1032" src=two_rims.png>
 lang=EN style='font-size:10.5pt;font-family:"Helvetica",sans-serif;mso-fareast-font-family:
 "Times New Roman";color:#333333;mso-ansi-language:EN'><o:p></o:p></span></p>
 <br>
-
+</div>
 
 <!-- Conclusion -->
 
